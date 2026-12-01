@@ -1,93 +1,199 @@
 <!DOCTYPE html>
-<html lang="zh-Hans">
+<html lang="zh-Hans" data-mood="noon">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>好友邀请 · Friend Invite · 外卖呢</title>
-  <meta name="description" content="填写邀请码并验证后，邀请双方各得应用内体验礼金。" />
-  <meta property="og:title" content="好友邀请 · Friend Invite · 外卖呢" />
-  <meta property="og:description" content="填写邀请码并验证后，邀请双方各得应用内体验礼金。" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>好友邀请 · Friend Invite · 外卖呢 Takeout Odyssey</title>
+  <meta name="description" content="填写好友邀请码并经不同 iCloud 身份确认后，双方各得应用内体验礼金（无现金价值）。" />
+  <meta name="theme-color" content="#FAF2E5" />
+  <link rel="canonical" href="https://moyuziya.github.io/takeout-odyssey/invite/" />
+
+  <!-- Open Graph -->
   <meta property="og:type" content="website" />
-  <meta name="twitter:card" content="summary" />
-  
-  <link rel="icon" href="/takeout-odyssey/app-icon.png" />
-  <link rel="apple-touch-icon" href="/takeout-odyssey/app-icon.png" />
-  <link rel="stylesheet" href="/takeout-odyssey/styles.css" />
+  <meta property="og:site_name" content="外卖呢 · Takeout Odyssey" />
+  <meta property="og:title" content="好友邀请 · Friend Invite · 外卖呢 Takeout Odyssey" />
+  <meta property="og:description" content="填写好友邀请码并经不同 iCloud 身份确认后，双方各得应用内体验礼金（无现金价值）。" />
+  <meta property="og:url" content="https://moyuziya.github.io/takeout-odyssey/invite/" />
+  <meta property="og:image" content="https://moyuziya.github.io/takeout-odyssey/assets/og-card.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ko_KR" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta property="og:locale:alternate" content="zh_TW" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="好友邀请 · Friend Invite · 外卖呢 Takeout Odyssey" />
+  <meta name="twitter:description" content="填写好友邀请码并经不同 iCloud 身份确认后，双方各得应用内体验礼金（无现金价值）。" />
+  <meta name="twitter:image" content="https://moyuziya.github.io/takeout-odyssey/assets/og-card.jpg" />
+
+  <!-- Icons -->
+  <link rel="icon" type="image/png" href="../assets/favicon.png" />
+  <link rel="apple-touch-icon" href="../app-icon.png" />
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@500;700&family=Noto+Serif+SC:wght@600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+
+  <link rel="stylesheet" href="../styles.css" />
+
 </head>
-<body>
-  <main>
-    <header class="site-header shell">
-  <a href="/takeout-odyssey/" class="brand" aria-label="外卖呢首页">
-    <img src="/takeout-odyssey/app-icon.png" alt="" />
-    <span><strong>外卖呢</strong><small>Takeout Odyssey</small></span>
-  </a>
-  <nav aria-label="主要导航">
-    <a href="/takeout-odyssey/">首页 · Home</a>
-    <a href="/takeout-odyssey/support/">支持 · Support</a>
-    <a href="/takeout-odyssey/privacy/">隐私 · Privacy</a>
-  </nav>
+<body data-page="invite" data-asset-base="../">
+<header class="site-header">
+  <div class="shell header-inner">
+    <a class="brand" href="../">
+      <img class="brand-icon" src="../assets/app-icon.webp" alt="外卖呢 Takeout Odyssey" width="42" height="42" />
+      <span class="brand-text">
+        <span class="brand-title" data-i18n="brandName">外卖呢</span>
+        <span class="brand-sub" data-i18n="brandSub">Takeout Odyssey</span>
+      </span>
+    </a>
+
+    <nav class="header-nav" aria-label="Primary Navigation">
+      <a class="nav-link" href="../" data-i18n="navOverview"></a><a class="nav-link" href="../#kitchens" data-i18n="navKitchens"></a><a class="nav-link" href="../#receipt" data-i18n="navReceipt"></a><a class="nav-link" href="../#screens" data-i18n="navScreens"></a><a class="nav-link" href="../support/" data-i18n="navSupport"></a><a class="nav-link" href="../privacy/" data-i18n="navPrivacy"></a>
+    </nav>
+
+    <div class="header-controls">
+      <!-- Desktop Inline 5-Language Switcher -->
+      <div class="lang-inline" role="group" aria-label="Language Switcher">
+        <button type="button" class="lang-pill active" data-set-lang="zh-Hans" aria-pressed="true" title="简体中文">简</button>
+        <button type="button" class="lang-pill" data-set-lang="en" aria-pressed="false" title="English">EN</button>
+        <button type="button" class="lang-pill" data-set-lang="ko" aria-pressed="false" title="한국어">한국</button>
+        <button type="button" class="lang-pill" data-set-lang="ja" aria-pressed="false" title="日本語">日本</button>
+        <button type="button" class="lang-pill" data-set-lang="zh-Hant" aria-pressed="false" title="繁體中文">繁</button>
+      </div>
+
+      <!-- Mobile Top-Bar 5-Language Switcher -->
+      <div class="lang-mobile-wrap">
+        <button type="button" class="icon-pill-btn" id="mobile-lang-btn" aria-expanded="false" aria-haspopup="true" aria-label="Language">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span id="mobile-lang-short">简</span>
+          <span aria-hidden="true" style="font-size:10px;opacity:.7;">▾</span>
+        </button>
+        <div class="lang-dropdown" id="lang-dropdown" role="menu">
+          <button type="button" class="lang-option active" data-set-lang="zh-Hans" role="menuitem"><span>简体中文</span><small>ZH</small></button>
+          <button type="button" class="lang-option" data-set-lang="en" role="menuitem"><span>English</span><small>EN</small></button>
+          <button type="button" class="lang-option" data-set-lang="ko" role="menuitem"><span>한국어</span><small>KO</small></button>
+          <button type="button" class="lang-option" data-set-lang="ja" role="menuitem"><span>日本語</span><small>JA</small></button>
+          <button type="button" class="lang-option" data-set-lang="zh-Hant" role="menuitem"><span>繁體中文</span><small>繁</small></button>
+        </div>
+      </div>
+
+      <!-- Opt-In 4-Track Cozy Radio (Default Muted) -->
+      <div class="radio-wrap">
+        <div class="radio-pill-group">
+          <button type="button" class="radio-btn" id="radio-toggle-btn" aria-pressed="false" aria-label="Toggle Radio">
+            <span class="eq-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="radio-label-text" id="radio-label-text" data-i18n="audioOff">电台静音</span>
+          </button>
+          <button type="button" class="radio-tune-btn" id="radio-drawer-btn" aria-expanded="false" aria-label="Radio Tracks & Volume">▾</button>
+        </div>
+        <div class="radio-drawer" id="radio-drawer" role="dialog" aria-label="Corner Lo-Fi Radio">
+          <div class="radio-drawer-head">
+            <span class="radio-drawer-title" data-i18n="audioTitle">街角 Lo-Fi 电台</span>
+            <small id="radio-now-track" style="font-size:11px;color:var(--accent);font-weight:700;"></small>
+          </div>
+          <p class="radio-drawer-hint" data-i18n="audioHint"></p>
+          <div class="radio-track-list">
+            <button type="button" class="radio-track-btn" data-mood="dawn">Dawn Cafe</button>
+            <button type="button" class="radio-track-btn active" data-mood="noon">Noon Street</button>
+            <button type="button" class="radio-track-btn" data-mood="dusk">Dusk Radio</button>
+            <button type="button" class="radio-track-btn" data-mood="midnight">Midnight Rain</button>
+          </div>
+          <div class="radio-footer-row">
+            <button type="button" class="radio-sfx-toggle active" id="radio-sfx-btn" data-i18n="audioSfxOn"></button>
+            <label class="radio-vol">
+              <span data-i18n="audioVolume">音量</span>
+              <input type="range" id="radio-vol-slider" min="0.05" max="0.85" step="0.05" value="0.36" aria-label="Volume" />
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <a class="header-cta" href="https://apps.apple.com/app/id6801539545" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.68-.82 1.14-1.97 1.01-3.11-.98.04-2.17.65-2.87 1.47-.63.72-1.18 1.89-1.03 3 .11.01.21.02.31.02.98 0 2.02-.57 2.58-1.38"/></svg>
+        <span data-i18n="headerCta">App Store 下载</span>
+      </a>
+
+      <button type="button" class="icon-pill-btn mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-label="Menu">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-nav-drawer" id="mobile-nav-drawer">
+    <div class="mobile-nav-links">
+      <a class="" href="../" data-i18n="navOverview"></a><a class="" href="../#kitchens" data-i18n="navKitchens"></a><a class="" href="../#receipt" data-i18n="navReceipt"></a><a class="" href="../#screens" data-i18n="navScreens"></a><a class="" href="../support/" data-i18n="navSupport"></a><a class="" href="../privacy/" data-i18n="navPrivacy"></a><a class="active" href="../invite/" data-i18n="navInvite"></a>
+    </div>
+  </div>
 </header>
-    <section class="invite-page shell" id="invite-root">
-  <img class="invite-mascot" src="/takeout-odyssey/app-icon.png" alt="外卖呢奔跑饭盒角色" />
-  <p class="eyebrow">好友邀请 · FRIEND INVITE</p>
-  <h1 id="inv-title">好友喊你一起点。<br /><span>A friend saved you a seat.</span></h1>
-  <div id="inv-valid" style="display:none;">
-    <div class="invite-code"><small>邀请码 · INVITE CODE</small><strong id="inv-code"></strong></div>
-    <p>在首次使用或“我的”中填写并确认。经不同 iCloud 身份验证后，邀请码会永久锁定，邀请方和被邀请方各得 <strong>5000.00元</strong> 应用内体验礼金。</p>
-    <p class="en">Enter and confirm this code on first use or in My. After a different iCloud identity is verified, the code is permanently locked and both people receive <strong>$625.00</strong> in-app experience credit.</p>
-    <div class="invite-actions">
-      <a class="button primary" id="inv-open" href="jwm://invite/">打开外卖呢 · Open App</a>
-      <button class="button ghost" id="inv-copy" type="button">复制邀请码 · Copy code</button>
+<main class="shell subpage-wrap">
+  <section class="invite-card" id="invite-root">
+    <img class="invite-mascot" src="../assets/mascot.webp" alt="外卖呢奔跑饭盒角色" width="124" height="114" />
+    <p class="eyebrow" data-i18n="invEyebrow"></p>
+    <h1 id="inv-title" data-i18n="invTitleValid"></h1>
+    <p class="subpage-lead" id="inv-sub" style="margin-inline:auto;max-width:560px;" data-i18n="invSubValid"></p>
+
+    <div id="inv-valid" style="display:none;">
+      <div class="invite-code-box">
+        <small data-i18n="invCodeLabel">INVITE CODE</small>
+        <strong id="inv-code"></strong>
+      </div>
+      <p style="max-width:620px;margin:0 auto;color:var(--ink-soft);" data-i18n="invDescValid"></p>
+      <div class="invite-actions">
+        <a class="btn-store-live" id="inv-open" href="jwm://invite/">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.68-.82 1.14-1.97 1.01-3.11-.98.04-2.17.65-2.87 1.47-.63.72-1.18 1.89-1.03 3 .11.01.21.02.31.02.98 0 2.02-.57 2.58-1.38"/></svg>
+          <span class="btn-store-stack"><strong data-i18n="invOpenApp"></strong></span>
+        </a>
+        <button class="btn-outline" id="inv-copy" type="button" data-i18n="invCopy"></button>
+      </div>
+      <div style="margin-top:18px;">
+        <a style="color:var(--accent);font-size:13.5px;font-weight:750;" href="https://apps.apple.com/app/id6801539545" target="_blank" rel="noopener noreferrer" data-i18n="invNeedApp"></a>
+      </div>
+      <div class="virtual-seal" style="width:176px;margin-top:26px;">
+        <span data-i18n="sealTop"></span>
+        <strong data-i18n="sealMid" style="font-size:14px;">NO CASH VALUE</strong>
+        <small data-i18n="sealBot"></small>
+      </div>
+      <p class="invite-fine-print" data-i18n="invFinePrint"></p>
     </div>
-    <p class="fine-print">分享或打开链接本身不会发奖；必须由被邀请方主动填写、确认并验证。礼金无现金价值，不可提现、兑换、转让或购买真实商品。<br />Sharing or opening this link grants nothing by itself. The invitee must explicitly enter, confirm, and validate the code. Credit has no cash value.</p>
-  </div>
-  <div id="inv-invalid" style="display:none;">
-    <p>未检测到完整的 8 位以上邀请码，请返回查看好友分享的完整链接，或查看使用帮助。</p>
-    <p class="en">This link does not contain a complete invite code. Ask your friend to resend the invite link or check our support page.</p>
-    <div class="invite-actions">
-      <a class="button primary" href="/takeout-odyssey/">返回首页 · Home</a>
-      <a class="button ghost" href="/takeout-odyssey/support/">查看帮助 · View Support</a>
+
+    <div id="inv-invalid" style="display:none;margin-top:22px;">
+      <p style="max-width:580px;margin:0 auto;color:var(--ink-soft);" data-i18n="invDescInvalid"></p>
+      <div class="invite-actions">
+        <a class="btn-store-live" href="../"><strong data-i18n="invBackHome"></strong></a>
+        <a class="btn-outline" href="../support/" data-i18n="invGoSupport"></a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="shell">
+    <div class="footer-top">
+      <a class="brand" href="../">
+        <img class="brand-icon" src="../assets/app-icon.webp" alt="外卖呢" width="38" height="38" />
+        <span class="brand-text">
+          <span class="brand-title" data-i18n="brandName">外卖呢</span>
+          <span class="brand-sub" data-i18n="brandSub">Takeout Odyssey</span>
+        </span>
+      </a>
+      <nav class="footer-nav" aria-label="Footer Navigation">
+        <a href="../" data-i18n="navOverview">剧场首页</a>
+        <a href="../invite/" data-i18n="navInvite">好友邀请</a>
+        <a href="../support/" data-i18n="navSupport">使用帮助</a>
+        <a href="../privacy/" data-i18n="navPrivacy">隐私政策</a>
+        <a href="mailto:moyuziya@163.com" data-i18n="footerContact">联系我们</a>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-disclaimer" data-i18n="footerDisclaimer"></p>
+      <span data-i18n="footerCopy">© 2026 外卖呢 · Takeout Odyssey</span>
     </div>
   </div>
-</section>
-<script>
-(function() {
-  var raw = "";
-  var params = new URLSearchParams(window.location.search);
-  if (params.get("code")) {
-    raw = params.get("code");
-  } else {
-    var m = window.location.pathname.match(/\/invite\/([^\/]+)/i);
-    if (m && m[1]) raw = decodeURIComponent(m[1]);
-  }
-  var code = (raw || "").toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 16);
-  if (code.length >= 8) {
-    document.getElementById("inv-code").textContent = code;
-    document.getElementById("inv-open").href = "jwm://invite/" + encodeURIComponent(code);
-    document.getElementById("inv-valid").style.display = "block";
-    var btn = document.getElementById("inv-copy");
-    btn.addEventListener("click", function() {
-      if (navigator.clipboard) {
-        navigator.clipboard.writeText(code).then(function() {
-          btn.textContent = "已复制 · Copied";
-          setTimeout(function() { btn.textContent = "复制邀请码 · Copy code"; }, 1800);
-        });
-      }
-    });
-  } else {
-    document.getElementById("inv-title").innerHTML = "这个邀请码不完整。<br /><span>This invite code is incomplete.</span>";
-    document.getElementById("inv-invalid").style.display = "block";
-  }
-})();
-</script>
-    <footer class="footer shell">
-  <span>© 2026 外卖呢 · Takeout Odyssey</span>
-  <nav aria-label="页脚导航">
-    <a href="/takeout-odyssey/privacy/">隐私政策</a>
-    <a href="/takeout-odyssey/support/">支持</a>
-    <a href="mailto:moyuziya@163.com">联系</a>
-  </nav>
 </footer>
-  </main>
+<script src="../i18n.js"></script>
+<script src="../site.js"></script>
 </body>
 </html>

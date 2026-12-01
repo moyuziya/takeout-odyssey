@@ -1,88 +1,511 @@
 <!DOCTYPE html>
-<html lang="zh-Hans">
+<html lang="zh-Hans" data-mood="noon">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>外卖呢 · Takeout Odyssey</title>
-  <meta name="description" content="点一份永远不会真的送到的外卖。A cozy living virtual takeout simulator for iPhone & iPad." />
-  <meta property="og:title" content="外卖呢 · Takeout Odyssey" />
-  <meta property="og:description" content="点一份永远不会真的送到的外卖。A cozy living virtual takeout simulator for iPhone & iPad." />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>外卖呢 · Takeout Odyssey — 会呼吸的城市味觉剧场</title>
+  <meta name="description" content="点一份永远不会真的送到的外卖。50 家原创小店、650 道细绘料理、昼夜天光与 Lo-Fi 电台、灵动岛配送与收藏级鎏金小票工坊，iPhone & iPad 零广告治愈呈现。" />
+  <meta name="theme-color" content="#FAF2E5" />
+  <link rel="canonical" href="https://moyuziya.github.io/takeout-odyssey/" />
+
+  <!-- Open Graph -->
   <meta property="og:type" content="website" />
-  <meta name="twitter:card" content="summary" />
-  <meta property="og:image" content="https://moyuziya.github.io/takeout-odyssey/app-icon.png" />
-  <meta name="twitter:image" content="https://moyuziya.github.io/takeout-odyssey/app-icon.png" />
-  <link rel="icon" href="/takeout-odyssey/app-icon.png" />
-  <link rel="apple-touch-icon" href="/takeout-odyssey/app-icon.png" />
-  <link rel="stylesheet" href="/takeout-odyssey/styles.css" />
+  <meta property="og:site_name" content="外卖呢 · Takeout Odyssey" />
+  <meta property="og:title" content="外卖呢 · Takeout Odyssey — 会呼吸的城市味觉剧场" />
+  <meta property="og:description" content="点一份永远不会真的送到的外卖。50 家原创小店、650 道细绘料理、昼夜天光与 Lo-Fi 电台、灵动岛配送与收藏级鎏金小票工坊，iPhone & iPad 零广告治愈呈现。" />
+  <meta property="og:url" content="https://moyuziya.github.io/takeout-odyssey/" />
+  <meta property="og:image" content="https://moyuziya.github.io/takeout-odyssey/assets/og-card.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ko_KR" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta property="og:locale:alternate" content="zh_TW" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="外卖呢 · Takeout Odyssey — 会呼吸的城市味觉剧场" />
+  <meta name="twitter:description" content="点一份永远不会真的送到的外卖。50 家原创小店、650 道细绘料理、昼夜天光与 Lo-Fi 电台、灵动岛配送与收藏级鎏金小票工坊，iPhone & iPad 零广告治愈呈现。" />
+  <meta name="twitter:image" content="https://moyuziya.github.io/takeout-odyssey/assets/og-card.jpg" />
+
+  <!-- Icons -->
+  <link rel="icon" type="image/png" href="./assets/favicon.png" />
+  <link rel="apple-touch-icon" href="./app-icon.png" />
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@500;700&family=Noto+Serif+SC:wght@600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+
+  <link rel="stylesheet" href="./styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "外卖呢 · Takeout Odyssey",
+    "alternateName": ["外卖呢", "Takeout Odyssey", "배달왔나요?", "デリバリーまだ？", "外送來了沒"],
+    "applicationCategory": "GameApplication",
+    "operatingSystem": "iOS, iPadOS",
+    "description": "A cozy living virtual takeout theater for iPhone & iPad featuring 50 original restaurants, 650 dishes including 50 hidden Chef's 13th Dishes, circadian sky & Lo-Fi soundscapes, Live Activities delivery, and Collector Foil Receipt Atelier. 100% ad-free pure simulated entertainment.",
+    "inLanguage": ["zh-Hans", "en", "ko", "ja", "zh-Hant"],
+    "url": "https://moyuziya.github.io/takeout-odyssey/",
+    "downloadUrl": "https://apps.apple.com/app/id6801539545",
+    "image": "https://moyuziya.github.io/takeout-odyssey/assets/og-card.jpg",
+    "author": {
+      "@type": "Person",
+      "name": "Zejing Ceng"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "url": "https://apps.apple.com/app/id6801539545"
+    }
+  }
+  </script>
 </head>
-<body>
-  <main>
-    <header class="site-header shell">
-  <a href="/takeout-odyssey/" class="brand" aria-label="外卖呢首页">
-    <img src="/takeout-odyssey/app-icon.png" alt="" />
-    <span><strong>外卖呢</strong><small>Takeout Odyssey</small></span>
-  </a>
-  <nav aria-label="主要导航">
-    <a href="/takeout-odyssey/" class="active" aria-current="page">首页 · Home</a>
-    <a href="/takeout-odyssey/support/">支持 · Support</a>
-    <a href="/takeout-odyssey/privacy/">隐私 · Privacy</a>
-  </nav>
-</header>
-    <section class="hero shell">
-  <div class="hero-copy">
-    <p class="eyebrow">外卖呢 · TAKEOUT ODYSSEY 2.0</p>
-    <h1>点一份，<br />永远不会真的送到的外卖。</h1>
-    <p class="hero-en">A cozy living takeout theater that breathes with light, weather, and sound—without selling or delivering anything real.</p>
-    <div class="hero-actions">
-      <a class="button primary" href="/takeout-odyssey/support/">使用帮助 · Support</a>
-      <a class="button ghost" href="/takeout-odyssey/privacy/">隐私政策 · Privacy</a>
+<body data-page="home" data-asset-base="./">
+<header class="site-header">
+  <div class="shell header-inner">
+    <a class="brand" href="./">
+      <img class="brand-icon" src="./assets/app-icon.webp" alt="外卖呢 Takeout Odyssey" width="42" height="42" />
+      <span class="brand-text">
+        <span class="brand-title" data-i18n="brandName">外卖呢</span>
+        <span class="brand-sub" data-i18n="brandSub">Takeout Odyssey</span>
+      </span>
+    </a>
+
+    <nav class="header-nav" aria-label="Primary Navigation">
+      <a class="nav-link active" href="./" aria-current="page" data-i18n="navOverview"></a><a class="nav-link" href="./#kitchens" data-i18n="navKitchens"></a><a class="nav-link" href="./#receipt" data-i18n="navReceipt"></a><a class="nav-link" href="./#screens" data-i18n="navScreens"></a><a class="nav-link" href="./support/" data-i18n="navSupport"></a><a class="nav-link" href="./privacy/" data-i18n="navPrivacy"></a>
+    </nav>
+
+    <div class="header-controls">
+      <!-- Desktop Inline 5-Language Switcher -->
+      <div class="lang-inline" role="group" aria-label="Language Switcher">
+        <button type="button" class="lang-pill active" data-set-lang="zh-Hans" aria-pressed="true" title="简体中文">简</button>
+        <button type="button" class="lang-pill" data-set-lang="en" aria-pressed="false" title="English">EN</button>
+        <button type="button" class="lang-pill" data-set-lang="ko" aria-pressed="false" title="한국어">한국</button>
+        <button type="button" class="lang-pill" data-set-lang="ja" aria-pressed="false" title="日本語">日本</button>
+        <button type="button" class="lang-pill" data-set-lang="zh-Hant" aria-pressed="false" title="繁體中文">繁</button>
+      </div>
+
+      <!-- Mobile Top-Bar 5-Language Switcher -->
+      <div class="lang-mobile-wrap">
+        <button type="button" class="icon-pill-btn" id="mobile-lang-btn" aria-expanded="false" aria-haspopup="true" aria-label="Language">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span id="mobile-lang-short">简</span>
+          <span aria-hidden="true" style="font-size:10px;opacity:.7;">▾</span>
+        </button>
+        <div class="lang-dropdown" id="lang-dropdown" role="menu">
+          <button type="button" class="lang-option active" data-set-lang="zh-Hans" role="menuitem"><span>简体中文</span><small>ZH</small></button>
+          <button type="button" class="lang-option" data-set-lang="en" role="menuitem"><span>English</span><small>EN</small></button>
+          <button type="button" class="lang-option" data-set-lang="ko" role="menuitem"><span>한국어</span><small>KO</small></button>
+          <button type="button" class="lang-option" data-set-lang="ja" role="menuitem"><span>日本語</span><small>JA</small></button>
+          <button type="button" class="lang-option" data-set-lang="zh-Hant" role="menuitem"><span>繁體中文</span><small>繁</small></button>
+        </div>
+      </div>
+
+      <!-- Opt-In 4-Track Cozy Radio (Default Muted) -->
+      <div class="radio-wrap">
+        <div class="radio-pill-group">
+          <button type="button" class="radio-btn" id="radio-toggle-btn" aria-pressed="false" aria-label="Toggle Radio">
+            <span class="eq-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="radio-label-text" id="radio-label-text" data-i18n="audioOff">电台静音</span>
+          </button>
+          <button type="button" class="radio-tune-btn" id="radio-drawer-btn" aria-expanded="false" aria-label="Radio Tracks & Volume">▾</button>
+        </div>
+        <div class="radio-drawer" id="radio-drawer" role="dialog" aria-label="Corner Lo-Fi Radio">
+          <div class="radio-drawer-head">
+            <span class="radio-drawer-title" data-i18n="audioTitle">街角 Lo-Fi 电台</span>
+            <small id="radio-now-track" style="font-size:11px;color:var(--accent);font-weight:700;"></small>
+          </div>
+          <p class="radio-drawer-hint" data-i18n="audioHint"></p>
+          <div class="radio-track-list">
+            <button type="button" class="radio-track-btn" data-mood="dawn">Dawn Cafe</button>
+            <button type="button" class="radio-track-btn active" data-mood="noon">Noon Street</button>
+            <button type="button" class="radio-track-btn" data-mood="dusk">Dusk Radio</button>
+            <button type="button" class="radio-track-btn" data-mood="midnight">Midnight Rain</button>
+          </div>
+          <div class="radio-footer-row">
+            <button type="button" class="radio-sfx-toggle active" id="radio-sfx-btn" data-i18n="audioSfxOn"></button>
+            <label class="radio-vol">
+              <span data-i18n="audioVolume">音量</span>
+              <input type="range" id="radio-vol-slider" min="0.05" max="0.85" step="0.05" value="0.36" aria-label="Volume" />
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <a class="header-cta" href="https://apps.apple.com/app/id6801539545" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.68-.82 1.14-1.97 1.01-3.11-.98.04-2.17.65-2.87 1.47-.63.72-1.18 1.89-1.03 3 .11.01.21.02.31.02.98 0 2.02-.57 2.58-1.38"/></svg>
+        <span data-i18n="headerCta">App Store 下载</span>
+      </a>
+
+      <button type="button" class="icon-pill-btn mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-label="Menu">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
     </div>
-    <p class="release-note">现已支持 iPhone 与原生 iPadOS · Available on iPhone &amp; iPad</p>
   </div>
-  <div class="mascot-stage" aria-label="外卖呢奔跑饭盒应用图标">
-    <div class="orbit orbit-one"></div>
-    <div class="orbit orbit-two"></div>
-    <img class="mascot" src="/takeout-odyssey/app-icon.png" alt="奔跑的饭盒角色" />
-    <span class="spark spark-one">✦</span>
-    <span class="spark spark-two">✦</span>
+  <div class="mobile-nav-drawer" id="mobile-nav-drawer">
+    <div class="mobile-nav-links">
+      <a class="active" href="./" data-i18n="navOverview"></a><a class="" href="./#kitchens" data-i18n="navKitchens"></a><a class="" href="./#receipt" data-i18n="navReceipt"></a><a class="" href="./#screens" data-i18n="navScreens"></a><a class="" href="./support/" data-i18n="navSupport"></a><a class="" href="./privacy/" data-i18n="navPrivacy"></a><a class="" href="./invite/" data-i18n="navInvite"></a>
+    </div>
   </div>
-</section>
-<section class="feature-wrap">
-  <div class="shell feature-grid">
-    <article class="feature">
-      <span>01</span>
-      <p>50 家原创商家，650 道常规与主厨私房隐藏餐食，配合昼夜天光与四季天气实时演进。</p>
-      <small>50 original restaurants and 650 dishes—including 50 hidden Chef’s 13th Dishes—with living circadian lighting and weather.</small>
-    </article>
-    <article class="feature">
-      <span>02</span>
-      <p>从主厨盲盒、优惠券、结算到真实街区骑手配送、灵动岛进度与热敏吐票小票工坊，全程零广告治愈呈现。</p>
-      <small>From Chef’s Blind-Box, coupons, and live street delivery to Live Activities and Collector Foil Receipt Atelier—100% ad-free.</small>
-    </article>
-    <article class="feature">
-      <span>03</span>
-      <p>这是纯模拟娱乐体验：没有真实餐饮、商家、骑手配送或可提现现金价值，可选 Apple 内购均仅限应用内体验。</p>
-      <small>Pure simulated entertainment: no real food, delivery, or cash value. Optional Apple In-App Purchases stay strictly in-app.</small>
-    </article>
+</header>
+
+<main>
+  <!-- Circadian Time-of-Day Lighting & Soundtrack Bar -->
+  <div class="shell mood-strip-wrap">
+    <div class="mood-strip" role="region" aria-label="Time of Day Mood Switcher">
+      <div class="mood-strip-meta">
+        <span class="live-dot" aria-hidden="true"></span>
+        <span id="mood-strip-weather">午间 · 晴朗微风 24°C</span>
+      </div>
+      <div class="mood-pills" role="group" aria-label="Time of day">
+        <button type="button" class="mood-pill" data-mood="dawn" aria-pressed="false"><span aria-hidden="true">☀</span><span class="mood-pill-text">晨光咖啡</span></button>
+        <button type="button" class="mood-pill active" data-mood="noon" aria-pressed="true"><span aria-hidden="true">✦</span><span class="mood-pill-text">午间烟火</span></button>
+        <button type="button" class="mood-pill" data-mood="dusk" aria-pressed="false"><span aria-hidden="true">◐</span><span class="mood-pill-text">落日微风</span></button>
+        <button type="button" class="mood-pill" data-mood="midnight" aria-pressed="false"><span aria-hidden="true">☾</span><span class="mood-pill-text">深夜雨声</span></button>
+      </div>
+    </div>
   </div>
-</section>
-<section class="shell referral-callout">
-  <div>
-    <p class="eyebrow">好友邀请 · FRIEND INVITE</p>
-    <h2>好友填码，双方各得礼金。</h2>
-    <p>分享本身不会到账。好友在首次使用或“我的”填写并确认邀请码，经不同 iCloud 身份验证后，邀请码永久锁定，双方各得 <strong>5000.00元</strong> 应用内体验礼金。</p>
-    <p class="muted">Sharing alone grants nothing. Once a different iCloud identity enters and confirms the code, it is locked and both people receive <strong>$625.00</strong> in-app experience credit.</p>
+
+  <!-- Hero Stage -->
+  <section class="hero">
+    <div class="shell hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="heroEyebrow">2.0 会呼吸的城市味觉剧场 · IPHONE &amp; IPAD</p>
+        <h1 data-i18n="heroTitle">点一份，
+永远不会真的送到的外卖。</h1>
+        <p class="hero-lead" data-i18n="heroLead"></p>
+
+        <!-- All Channels Row: Live App Store + Grayed Planned WeChat Mini Game & macOS -->
+        <div class="channels-row">
+          <a class="btn-store-live" href="https://apps.apple.com/app/id6801539545" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.68-.82 1.14-1.97 1.01-3.11-.98.04-2.17.65-2.87 1.47-.63.72-1.18 1.89-1.03 3 .11.01.21.02.31.02.98 0 2.02-.57 2.58-1.38"/></svg>
+            <span class="btn-store-stack">
+              <small data-i18n="ctaAppStoreSub">现已上架 · 免费下载</small>
+              <strong data-i18n="ctaAppStoreTitle">App Store</strong>
+            </span>
+          </a>
+          <div class="planned-channel ">
+  <button type="button" class="btn-store-planned" aria-expanded="false" aria-haspopup="dialog">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8.7 4.2C4.6 4.2 1.3 7 1.3 10.5c0 2 1.1 3.8 2.8 5l-.7 2.2 2.5-1.3c.9.2 1.8.4 2.8.4.4 0 .7 0 1.1-.1-.2-.6-.3-1.2-.3-1.9 0-3.3 3-5.9 6.8-5.9.3 0 .6 0 .9.1-.8-2.8-3.9-4.8-8.5-4.8zm-2.5 5a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm5 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm11.5 5.6c0-2.9-2.8-5.2-6.3-5.2s-6.3 2.3-6.3 5.2 2.8 5.2 6.3 5.2c.8 0 1.6-.1 2.3-.4l2.1 1.1-.6-1.8c1.5-1 2.5-2.5 2.5-4.1zm-8.4-.7a.9.9 0 1 1 0-1.8.9.9 0 0 1 0 1.8zm4.2 0a.9.9 0 1 1 0-1.8.9.9 0 0 1 0 1.8z"/></svg>
+    <span class="btn-store-stack">
+      <strong data-i18n="ctaWechatTitle"></strong>
+      <span class="planned-badge" data-i18n="ctaWechatBadge"></span>
+    </span>
+  </button>
+  <div class="channel-popover" role="dialog">
+    <h4 data-i18n="ctaWechatPopTitle"></h4>
+    <p data-i18n="ctaWechatPopBody"></p>
+    <button type="button" class="popover-close-btn" data-i18n="ctaPopoverClose"></button>
   </div>
-  <div class="virtual-seal"><span>仅限应用内</span><strong>NO CASH VALUE</strong><small>不可提现、兑换、转让或购买真实商品</small></div>
-</section>
-    <footer class="footer shell">
-  <span>© 2026 外卖呢 · Takeout Odyssey</span>
-  <nav aria-label="页脚导航">
-    <a href="/takeout-odyssey/privacy/">隐私政策</a>
-    <a href="/takeout-odyssey/support/">支持</a>
-    <a href="mailto:moyuziya@163.com">联系</a>
-  </nav>
+</div>
+          <div class="planned-channel ">
+  <button type="button" class="btn-store-planned" aria-expanded="false" aria-haspopup="dialog">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2.5"/><path d="M2 20h20"/><path d="M9 16v4"/><path d="M15 16v4"/></svg>
+    <span class="btn-store-stack">
+      <strong data-i18n="ctaMacTitle"></strong>
+      <span class="planned-badge" data-i18n="ctaMacBadge"></span>
+    </span>
+  </button>
+  <div class="channel-popover" role="dialog">
+    <h4 data-i18n="ctaMacPopTitle"></h4>
+    <p data-i18n="ctaMacPopBody"></p>
+    <button type="button" class="popover-close-btn" data-i18n="ctaPopoverClose"></button>
+  </div>
+</div>
+        </div>
+
+        <div class="pledge-row">
+          <span class="pledge-item" data-i18n="heroPledge1"></span>
+          <span class="pledge-item" data-i18n="heroPledge2"></span>
+          <span class="pledge-item" data-i18n="heroPledge3"></span>
+        </div>
+      </div>
+
+      <div class="hero-stage">
+        <div class="hero-frame">
+          <img class="hero-banner-img" src="./assets/hero-banner.webp" alt="外卖呢 Takeout Odyssey 2.0 城市味觉剧场主视觉" width="1920" height="823" fetchpriority="high" />
+          <div class="hero-frame-scrim" aria-hidden="true"></div>
+          <div class="hero-weather-chip">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span id="hero-weather-text">午间 · 晴朗微风 24°C</span>
+          </div>
+          <div class="hero-stage-footer">
+            <strong data-i18n="heroStageTag">实时剧场氛围</strong>
+            <span data-i18n="heroStageCaption"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Theater Scale Metrics -->
+  <section class="metrics-band" aria-label="Highlights">
+    <div class="shell metrics-grid">
+      <div class="metric-card reveal">
+        <div class="metric-num" data-i18n="metric1Num">50</div>
+        <div class="metric-label" data-i18n="metric1Label"></div>
+        <div class="metric-sub" data-i18n="metric1Sub"></div>
+      </div>
+      <div class="metric-card reveal">
+        <div class="metric-num" data-i18n="metric2Num">650</div>
+        <div class="metric-label" data-i18n="metric2Label"></div>
+        <div class="metric-sub" data-i18n="metric2Sub"></div>
+      </div>
+      <div class="metric-card reveal">
+        <div class="metric-num" data-i18n="metric3Num">4</div>
+        <div class="metric-label" data-i18n="metric3Label"></div>
+        <div class="metric-sub" data-i18n="metric3Sub"></div>
+      </div>
+      <div class="metric-card reveal">
+        <div class="metric-num" data-i18n="metric4Num">0%</div>
+        <div class="metric-label" data-i18n="metric4Label"></div>
+        <div class="metric-sub" data-i18n="metric4Sub"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Curated Kitchens & Dishes Gallery -->
+  <section class="section-block" id="kitchens">
+    <div class="shell">
+      <div class="section-head reveal">
+        <p class="eyebrow" data-i18n="kitchensEyebrow"></p>
+        <h2 data-i18n="kitchensTitle"></h2>
+        <p data-i18n="kitchensLead"></p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="Filter Kitchens">
+        <button type="button" class="filter-tab active" data-filter="all" aria-pressed="true" data-i18n="filterAll"></button>
+        <button type="button" class="filter-tab" data-filter="comfort" aria-pressed="false" data-i18n="filterComfort"></button>
+        <button type="button" class="filter-tab" data-filter="night" aria-pressed="false" data-i18n="filterNight"></button>
+        <button type="button" class="filter-tab" data-filter="lavish" aria-pressed="false" data-i18n="filterLavish"></button>
+      </div>
+      <div class="kitchen-grid" id="kitchen-grid"></div>
+    </div>
+  </section>
+
+  <!-- Interactive Collector Foil Receipt Atelier -->
+  <section class="section-block atelier-band" id="receipt">
+    <div class="shell atelier-grid">
+      <div class="atelier-copy reveal">
+        <p class="eyebrow" data-i18n="receiptEyebrow"></p>
+        <h2 data-i18n="receiptTitle"></h2>
+        <p data-i18n="receiptLead"></p>
+
+        <div class="paper-picker">
+          <div class="paper-picker-label" data-i18n="paperLabel"></div>
+          <div class="paper-tabs" role="group" aria-label="Receipt Paper Style">
+            <button type="button" class="paper-tab" data-paper="classic" aria-pressed="false" data-i18n="paperClassic"></button>
+            <button type="button" class="paper-tab active" data-paper="foil" aria-pressed="true" data-i18n="paperFoil"></button>
+            <button type="button" class="paper-tab" data-paper="midnight" aria-pressed="false" data-i18n="paperMidnight"></button>
+          </div>
+        </div>
+
+        <div class="atelier-actions">
+          <button type="button" class="btn-atelier-primary" id="btn-print-receipt" data-i18n="btnPrint"></button>
+          <button type="button" class="btn-atelier-ghost" id="btn-blindbox-receipt" data-i18n="btnBlindbox"></button>
+          <button type="button" class="btn-atelier-ghost" id="btn-stamp-seal" data-i18n="btnStamp"></button>
+        </div>
+      </div>
+
+      <div class="printer-housing reveal">
+        <div class="printer-slot" aria-hidden="true"></div>
+        <div class="receipt-viewport">
+          <article class="receipt-paper" id="receipt-paper" data-paper="foil" aria-live="polite">
+            <div class="receipt-top-row">
+              <span class="receipt-badge" id="rcpt-badge"></span>
+              <span id="rcpt-visit"></span>
+              <span class="receipt-serial" id="rcpt-serial">#508E</span>
+            </div>
+            <h3 class="receipt-shop" id="rcpt-shop"></h3>
+            <div class="receipt-meta" id="rcpt-meta"></div>
+            <div class="receipt-photo-strip">
+              <img id="rcpt-photo" src="./assets/kitchens/m32-kingcrab.webp" alt="" width="900" height="600" />
+            </div>
+            <ul class="receipt-items" id="rcpt-items"></ul>
+            <div class="receipt-fees">
+              <div><span id="rcpt-pack-label"></span><span id="rcpt-pack-val"></span></div>
+              <div><span id="rcpt-deliv-label"></span><span id="rcpt-deliv-val"></span></div>
+              <div><span id="rcpt-coupon-label"></span><span id="rcpt-coupon-val"></span></div>
+            </div>
+            <div class="receipt-total-row">
+              <span id="rcpt-total-label"></span>
+              <strong id="rcpt-total-val"></strong>
+            </div>
+            <div class="receipt-motto-row">
+              <div class="receipt-motto-copy">
+                <blockquote id="rcpt-motto"></blockquote>
+                <small id="rcpt-stamp-line"></small>
+              </div>
+              <div class="wax-seal" id="rcpt-seal" data-seal-color="crimson"></div>
+            </div>
+            <div class="receipt-barcode" aria-hidden="true"></div>
+            <p class="receipt-nocash" id="rcpt-nocash"></p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Real App Store Showcase Gallery -->
+  <section class="section-block" id="screens">
+    <div class="shell">
+      <div class="section-head reveal">
+        <p class="eyebrow" data-i18n="screensEyebrow"></p>
+        <h2 data-i18n="screensTitle"></h2>
+        <p data-i18n="screensLead"></p>
+      </div>
+      <div class="screens-grid" id="screens-grid"></div>
+    </div>
+  </section>
+
+  <!-- Living Theater Pillars -->
+  <section class="section-block" style="padding-top:0;">
+    <div class="shell">
+      <div class="section-head reveal">
+        <p class="eyebrow" data-i18n="pillarsEyebrow"></p>
+        <h2 data-i18n="pillarsTitle"></h2>
+      </div>
+      <div class="pillars-grid reveal" id="pillars-grid"></div>
+    </div>
+  </section>
+
+  <!-- Platforms & Channels Matrix -->
+  <section class="section-block" id="platforms" style="padding-top:0;">
+    <div class="shell">
+      <div class="section-head reveal">
+        <p class="eyebrow" data-i18n="channelsEyebrow"></p>
+        <h2 data-i18n="channelsTitle"></h2>
+        <p data-i18n="channelsLead"></p>
+      </div>
+      <div class="platforms-grid reveal">
+        <article class="platform-card live">
+          <span class="platform-status" data-i18n="chanIosStatus"></span>
+          <h3>iPhone &amp; iPad</h3>
+          <p data-i18n="chanIosDesc"></p>
+          <div class="platform-action-row">
+            <a class="btn-store-live" href="https://apps.apple.com/app/id6801539545" target="_blank" rel="noopener noreferrer" style="width:100%;justify-content:center;">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.68-.82 1.14-1.97 1.01-3.11-.98.04-2.17.65-2.87 1.47-.63.72-1.18 1.89-1.03 3 .11.01.21.02.31.02.98 0 2.02-.57 2.58-1.38"/></svg>
+              <span class="btn-store-stack"><strong data-i18n="chanIosBtn"></strong></span>
+            </a>
+          </div>
+        </article>
+
+        <article class="platform-card planned-card">
+          <span class="platform-status" data-i18n="chanWechatStatus"></span>
+          <h3 data-i18n="ctaWechatTitle"></h3>
+          <p data-i18n="chanWechatDesc"></p>
+          <div class="platform-action-row">
+            <div class="planned-channel ">
+  <button type="button" class="btn-store-planned" aria-expanded="false" aria-haspopup="dialog">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8.7 4.2C4.6 4.2 1.3 7 1.3 10.5c0 2 1.1 3.8 2.8 5l-.7 2.2 2.5-1.3c.9.2 1.8.4 2.8.4.4 0 .7 0 1.1-.1-.2-.6-.3-1.2-.3-1.9 0-3.3 3-5.9 6.8-5.9.3 0 .6 0 .9.1-.8-2.8-3.9-4.8-8.5-4.8zm-2.5 5a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm5 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm11.5 5.6c0-2.9-2.8-5.2-6.3-5.2s-6.3 2.3-6.3 5.2 2.8 5.2 6.3 5.2c.8 0 1.6-.1 2.3-.4l2.1 1.1-.6-1.8c1.5-1 2.5-2.5 2.5-4.1zm-8.4-.7a.9.9 0 1 1 0-1.8.9.9 0 0 1 0 1.8zm4.2 0a.9.9 0 1 1 0-1.8.9.9 0 0 1 0 1.8z"/></svg>
+    <span class="btn-store-stack">
+      <strong data-i18n="ctaWechatTitle"></strong>
+      <span class="planned-badge" data-i18n="ctaWechatBadge"></span>
+    </span>
+  </button>
+  <div class="channel-popover" role="dialog">
+    <h4 data-i18n="ctaWechatPopTitle"></h4>
+    <p data-i18n="ctaWechatPopBody"></p>
+    <button type="button" class="popover-close-btn" data-i18n="ctaPopoverClose"></button>
+  </div>
+</div>
+          </div>
+        </article>
+
+        <article class="platform-card planned-card">
+          <span class="platform-status" data-i18n="chanMacStatus"></span>
+          <h3 data-i18n="ctaMacTitle"></h3>
+          <p data-i18n="chanMacDesc"></p>
+          <div class="platform-action-row">
+            <div class="planned-channel ">
+  <button type="button" class="btn-store-planned" aria-expanded="false" aria-haspopup="dialog">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2.5"/><path d="M2 20h20"/><path d="M9 16v4"/><path d="M15 16v4"/></svg>
+    <span class="btn-store-stack">
+      <strong data-i18n="ctaMacTitle"></strong>
+      <span class="planned-badge" data-i18n="ctaMacBadge"></span>
+    </span>
+  </button>
+  <div class="channel-popover" role="dialog">
+    <h4 data-i18n="ctaMacPopTitle"></h4>
+    <p data-i18n="ctaMacPopBody"></p>
+    <button type="button" class="popover-close-btn" data-i18n="ctaPopoverClose"></button>
+  </div>
+</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Friend Invite Banner -->
+  <section class="section-block" style="padding-top:0;">
+    <div class="shell">
+      <div class="referral-callout reveal">
+        <div>
+          <p class="eyebrow" data-i18n="inviteEyebrow"></p>
+          <h2 data-i18n="inviteTitle"></h2>
+          <p data-i18n="inviteBody"></p>
+          <a class="btn-outline" href="./invite/" data-i18n="inviteBtn"></a>
+        </div>
+        <div class="virtual-seal">
+          <span data-i18n="sealTop"></span>
+          <strong data-i18n="sealMid">NO CASH VALUE</strong>
+          <small data-i18n="sealBot"></small>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Fullscreen Lightbox Modal -->
+<div class="lightbox" id="gallery-lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Screenshot Preview">
+  <div class="lightbox-inner">
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close">×</button>
+    <div class="lightbox-img-box">
+      <img id="lightbox-img" src="./assets/screenshots/zh-Hans/01-living-theater.webp" alt="" />
+    </div>
+    <div class="lightbox-info">
+      <span class="lightbox-counter" id="lightbox-counter"></span>
+      <h3 id="lightbox-title"></h3>
+      <p id="lightbox-desc"></p>
+      <div class="lightbox-nav">
+        <button type="button" class="lightbox-btn" id="lightbox-prev" aria-label="Previous">←</button>
+        <button type="button" class="lightbox-btn" id="lightbox-next" aria-label="Next">→</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="shell">
+    <div class="footer-top">
+      <a class="brand" href="./">
+        <img class="brand-icon" src="./assets/app-icon.webp" alt="外卖呢" width="38" height="38" />
+        <span class="brand-text">
+          <span class="brand-title" data-i18n="brandName">外卖呢</span>
+          <span class="brand-sub" data-i18n="brandSub">Takeout Odyssey</span>
+        </span>
+      </a>
+      <nav class="footer-nav" aria-label="Footer Navigation">
+        <a href="./" data-i18n="navOverview">剧场首页</a>
+        <a href="./invite/" data-i18n="navInvite">好友邀请</a>
+        <a href="./support/" data-i18n="navSupport">使用帮助</a>
+        <a href="./privacy/" data-i18n="navPrivacy">隐私政策</a>
+        <a href="mailto:moyuziya@163.com" data-i18n="footerContact">联系我们</a>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-disclaimer" data-i18n="footerDisclaimer"></p>
+      <span data-i18n="footerCopy">© 2026 外卖呢 · Takeout Odyssey</span>
+    </div>
+  </div>
 </footer>
-  </main>
+<script src="./i18n.js"></script>
+<script src="./site.js"></script>
 </body>
 </html>
