@@ -29,8 +29,13 @@
     m32: "m32-kingcrab.webp",
     m46: "m46-jewelcake.webp"
   };
+  const WORTHII_URL_CN = "https://apps.apple.com/cn/app/apple-store/id6759552701?pt=128446670&ct=worthii_cn_site_xpromo&mt=8";
+  const WORTHII_URL_GLOBAL = "https://apps.apple.com/app/apple-store/id6758259130?pt=128446670&ct=worthii_us_site_xpromo&mt=8";
+  const PRESS_KITCHEN_IDS = ["m01", "m05", "m32", "m46"];
+  const DOUYIN_ID = "990588775";
+  const PRESS_EMAIL = "moyuziya@163.com";
 
-  let currentLang = "zh-Hans";
+  let currentLang = "en";
   let currentMood = "noon";
   let currentFilter = "all";
   let currentPaper = "foil";
@@ -67,13 +72,55 @@
 
   function normalizeLang(raw) {
     if (!raw) return null;
-    const s = String(raw).trim().toLowerCase();
-    if (s === "zh-hans" || s === "zh-cn" || s === "zh-sg" || s === "zh") return "zh-Hans";
-    if (s === "zh-hant" || s === "zh-tw" || s === "zh-hk" || s === "zh-mo") return "zh-Hant";
-    if (s.startsWith("ko")) return "ko";
-    if (s.startsWith("ja") || s === "jp") return "ja";
-    if (s.startsWith("en")) return "en";
+    const s = String(raw).trim().toLowerCase().replace(/_/g, "-");
+    if (!s) return null;
+    if (s === "hant" || s === "tw" || s === "hk" || s === "mo") return "zh-Hant";
+    if (s === "hans" || s === "cn" || s === "sg") return "zh-Hans";
+    if (s === "jp") return "ja";
+    if (s === "kr") return "ko";
+    if (s === "zh" || s.indexOf("zh-") === 0) {
+      const parts = s.split("-");
+      if (
+        parts.indexOf("hant") !== -1 ||
+        parts.indexOf("tw") !== -1 ||
+        parts.indexOf("hk") !== -1 ||
+        parts.indexOf("mo") !== -1
+      ) {
+        return "zh-Hant";
+      }
+      return "zh-Hans";
+    }
+    if (s === "ko" || s.indexOf("ko-") === 0) return "ko";
+    if (s === "ja" || s.indexOf("ja-") === 0) return "ja";
+    if (s === "en" || s.indexOf("en-") === 0) return "en";
     return null;
+  }
+
+  function detectSystemLang() {
+    try {
+      const candidates = [];
+      if (Array.isArray(navigator.languages)) {
+        for (let i = 0; i < navigator.languages.length; i++) candidates.push(navigator.languages[i]);
+      }
+      if (navigator.language) candidates.push(navigator.language);
+      if (navigator.userLanguage) candidates.push(navigator.userLanguage);
+      for (let j = 0; j < candidates.length; j++) {
+        const hit = normalizeLang(candidates[j]);
+        if (hit) return hit;
+      }
+    } catch (_) {}
+    return "en";
+  }
+
+  function hasExplicitLangOverride() {
+    try {
+      const q = new URLSearchParams(window.location.search).get("lang");
+      if (normalizeLang(q)) return true;
+    } catch (_) {}
+    try {
+      if (normalizeLang(localStorage.getItem(STORAGE_LANG))) return true;
+    } catch (_) {}
+    return false;
   }
 
   function detectInitialLang() {
@@ -86,11 +133,7 @@
       const saved = normalizeLang(localStorage.getItem(STORAGE_LANG));
       if (saved) return saved;
     } catch (_) {}
-    try {
-      const nav = normalizeLang(navigator.language || (navigator.languages && navigator.languages[0]));
-      if (nav) return nav;
-    } catch (_) {}
-    return "zh-Hans";
+    return detectSystemLang();
   }
 
   function detectInitialMood() {
@@ -177,12 +220,26 @@
   function toggleRadio() {
     radioPlaying = !radioPlaying;
     if (radioPlaying) {
+      const previewVideo = document.getElementById("preview-video");
+      if (previewVideo && !previewVideo.paused && !previewVideo.muted) {
+        previewVideo.muted = true;
+      }
       startOrSwitchBgm(currentMood);
       playSfx("sfx-stamp-click");
     } else {
       stopBgm();
     }
     updateRadioUI();
+  }
+
+  function pauseRadioForVideo() {
+    const video = document.getElementById("preview-video");
+    if (!video) return;
+    if (!video.paused && !video.muted && video.volume > 0 && radioPlaying) {
+      radioPlaying = false;
+      stopBgm();
+      updateRadioUI();
+    }
   }
 
   function updateRadioUI() {
@@ -600,11 +657,158 @@
   }
 
   /* ========================================================================
+     Live iOS Video Preview Theater + Cross-Promo Links + Press Kit Renderer
+     ======================================================================== */
+  function renderVideoPreview() {
+    const dict = t();
+    const base = assetBase();
+    const video = document.getElementById("preview-video");
+    if (video) {
+      const isZh = currentLang === "zh-Hans" || currentLang === "zh-Hant";
+      const targetVariant = isZh ? "zh" : "en";
+      const nextPoster = base + "assets/video/preview-" + targetVariant + "-poster.webp";
+      const nextSrc = base + "assets/video/preview-" + targetVariant + ".mp4";
+      if (video.getAttribute("data-video-lang") !== targetVariant) {
+        const wasPlaying = !video.paused;
+        video.pause();
+        video.setAttribute("data-video-lang", targetVariant);
+        video.poster = nextPoster;
+        video.src = nextSrc;
+        video.load();
+        if (wasPlaying) {
+          video.muted = true;
+          video.play().catch(function () {});
+        }
+      }
+    }
+
+    const beatsWrap = document.getElementById("preview-beats");
+    if (beatsWrap && Array.isArray(dict.previewBeats)) {
+      beatsWrap.innerHTML = dict.previewBeats.map(function (b) {
+        return '<article class="preview-beat-card">' +
+          '<span class="preview-beat-num">' + escapeHtml(b.num) + '</span>' +
+          '<div>' +
+            '<h3>' + escapeHtml(b.title) + '</h3>' +
+            '<p>' + escapeHtml(b.desc) + '</p>' +
+          '</div>' +
+        '</article>';
+      }).join("");
+    }
+  }
+
+  function updateDynamicLinks() {
+    const worthiiHref = currentLang === "zh-Hans" ? WORTHII_URL_CN : WORTHII_URL_GLOBAL;
+    document.querySelectorAll("[data-worthii-store]").forEach(function (a) {
+      a.setAttribute("href", worthiiHref);
+    });
+  }
+
+  function renderPressPage() {
+    const dict = t();
+    const base = assetBase();
+    const shotLoc = meta().shotLocale || "en-US";
+    const dlLabel = dict.pressDownloadBtn || "Download";
+
+    const factGrid = document.getElementById("press-fact-grid");
+    if (factGrid && Array.isArray(dict.pressFacts)) {
+      factGrid.innerHTML = dict.pressFacts.map(function (item) {
+        return '<div class="fact-item">' +
+          '<dt>' + escapeHtml(item.label) + '</dt>' +
+          '<dd>' + escapeHtml(item.value) + '</dd>' +
+        '</div>';
+      }).join("");
+    }
+
+    const highlightsList = document.getElementById("press-highlights-list");
+    if (highlightsList && Array.isArray(dict.pressHighlights)) {
+      highlightsList.innerHTML = dict.pressHighlights.map(function (line) {
+        return '<li>' + escapeHtml(line) + '</li>';
+      }).join("");
+    }
+
+    const screensGrid = document.getElementById("press-screens-grid");
+    if (screensGrid && Array.isArray(dict.screens)) {
+      screensGrid.innerHTML = dict.screens.map(function (sc) {
+        const fileUrl = base + "assets/screenshots/" + shotLoc + "/" + sc.file;
+        const dlName = "takeout-odyssey-" + shotLoc + "-" + sc.file;
+        return '<article class="press-asset-card">' +
+          '<div class="press-asset-thumb portrait">' +
+            '<img src="' + fileUrl + '" alt="' + escapeHtml(sc.title) + '" width="660" height="1434" loading="lazy" />' +
+          '</div>' +
+          '<div class="press-asset-info">' +
+            '<h3>' + escapeHtml(sc.title) + '</h3>' +
+            '<div class="press-asset-meta">' + escapeHtml(shotLoc) + ' · WebP</div>' +
+            '<div class="press-dl-btn">' +
+              '<a class="press-dl-link" href="' + fileUrl + '" download="' + escapeHtml(dlName) + '">' + escapeHtml(dlLabel) + ' ↓</a>' +
+            '</div>' +
+          '</div>' +
+        '</article>';
+      }).join("");
+    }
+
+    const kitchensGrid = document.getElementById("press-kitchens-grid");
+    if (kitchensGrid && Array.isArray(dict.kitchens)) {
+      const picks = PRESS_KITCHEN_IDS.map(function (id) {
+        return dict.kitchens.find(function (k) { return k.id === id; });
+      }).filter(Boolean);
+      kitchensGrid.innerHTML = picks.map(function (k) {
+        const imgFile = KITCHEN_IMAGES[k.id];
+        const fileUrl = base + "assets/kitchens/" + imgFile;
+        return '<article class="press-asset-card">' +
+          '<div class="press-asset-thumb cover">' +
+            '<img src="' + fileUrl + '" alt="' + escapeHtml(k.name) + '" width="900" height="600" loading="lazy" />' +
+          '</div>' +
+          '<div class="press-asset-info">' +
+            '<h3>' + escapeHtml(k.name) + '</h3>' +
+            '<div class="press-asset-meta">900 × 600 px · WebP</div>' +
+            '<div class="press-dl-btn">' +
+              '<a class="press-dl-link" href="' + fileUrl + '" download="takeout-odyssey-' + escapeHtml(imgFile) + '">' + escapeHtml(dlLabel) + ' ↓</a>' +
+            '</div>' +
+          '</div>' +
+        '</article>';
+      }).join("");
+    }
+
+    const rightsList = document.getElementById("press-rights-list");
+    if (rightsList && Array.isArray(dict.pressRightsList)) {
+      rightsList.innerHTML = dict.pressRightsList.map(function (line) {
+        return '<li>' + escapeHtml(line) + '</li>';
+      }).join("");
+    }
+  }
+
+  function copyTextWithFeedback(text, btn, labelEl, copiedText, getRestoreText) {
+    const done = function () {
+      if (labelEl) labelEl.textContent = copiedText;
+      if (btn) btn.classList.add("copied");
+      playSfx("sfx-stamp-click");
+      if (btn && btn._copyTimer) clearTimeout(btn._copyTimer);
+      if (btn) {
+        btn._copyTimer = setTimeout(function () {
+          btn.classList.remove("copied");
+          if (labelEl && typeof getRestoreText === "function") {
+            labelEl.textContent = getRestoreText();
+          }
+        }, 2000);
+      }
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done).catch(function () {
+        fallbackCopy(text);
+        done();
+      });
+    } else {
+      fallbackCopy(text);
+      done();
+    }
+  }
+
+  /* ========================================================================
      Master 5-Language Applicator
      ======================================================================== */
   function applyLanguage(lang, persistAndSync) {
-    const norm = normalizeLang(lang) || "zh-Hans";
-    currentLang = SUPPORTED_LANGS.includes(norm) ? norm : "zh-Hans";
+    const norm = normalizeLang(lang) || "en";
+    currentLang = SUPPORTED_LANGS.includes(norm) ? norm : "en";
     const dict = t();
     const m = meta();
 
@@ -614,6 +818,7 @@
     const pageType = (document.body && document.body.getAttribute("data-page")) || "home";
     const titleKey = pageType === "privacy" ? "titlePrivacy"
                    : pageType === "support" ? "titleSupport"
+                   : pageType === "press"   ? "titlePress"
                    : pageType === "invite"  ? "titleInvite"
                    : pageType === "404"     ? (parsedInviteCode.length >= 8 ? "titleInvite" : "title404")
                    : "titleHome";
@@ -647,12 +852,15 @@
 
     // Re-render dynamic blocks
     applyMood(currentMood, false);
+    renderVideoPreview();
     renderKitchens();
     renderReceipt(false);
     renderScreenshots();
     renderPillars();
     renderFaqs();
     renderPrivacySections();
+    renderPressPage();
+    updateDynamicLinks();
     updateInviteTexts();
     updateRadioUI();
 
@@ -943,6 +1151,53 @@
       });
     }
 
+    // Video preview vs Cozy Radio audio clash guard
+    const previewVideo = document.getElementById("preview-video");
+    if (previewVideo) {
+      previewVideo.addEventListener("play", pauseRadioForVideo);
+      previewVideo.addEventListener("volumechange", pauseRadioForVideo);
+    }
+
+    // Verified Social Hub Douyin ID 1-click copy chips
+    document.querySelectorAll("[data-copy-douyin]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        const label = btn.querySelector("[data-copy-label]") || btn;
+        copyTextWithFeedback(DOUYIN_ID, btn, label, t().socialDouyinCopied, function () {
+          return t().socialDouyinLabel;
+        });
+      });
+    });
+
+    // Press Kit 1-click copy email, pitch, and highlights
+    document.querySelectorAll("[data-copy-email]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        const label = btn.querySelector("[data-copy-label]") || btn;
+        copyTextWithFeedback(PRESS_EMAIL, btn, label, t().pressEmailCopied, function () {
+          return t().pressCopyEmail;
+        });
+      });
+    });
+
+    const copyPitchBtn = document.getElementById("btn-copy-pitch");
+    if (copyPitchBtn) {
+      copyPitchBtn.addEventListener("click", function () {
+        const payload = t().pressPitchHook + "\n\n" + t().pressPitchBody;
+        copyTextWithFeedback(payload, copyPitchBtn, copyPitchBtn, t().pressPitchCopied, function () {
+          return t().pressCopyPitch;
+        });
+      });
+    }
+
+    const copyHighlightsBtn = document.getElementById("btn-copy-highlights");
+    if (copyHighlightsBtn) {
+      copyHighlightsBtn.addEventListener("click", function () {
+        const payload = (t().pressHighlights || []).map(function (line) { return "- " + line; }).join("\n");
+        copyTextWithFeedback(payload, copyHighlightsBtn, copyHighlightsBtn, t().pressHighlightsCopied, function () {
+          return t().pressCopyHighlights;
+        });
+      });
+    }
+
     // Global click-outside and keyboard Escape handlers
     document.addEventListener("click", function (e) {
       if (!e.target.closest(".planned-channel")) {
@@ -1013,8 +1268,17 @@
     initPlannedChannels();
     bindControls();
     applyLanguage(currentLang, false);
+    window.addEventListener("languagechange", function () {
+      if (!hasExplicitLangOverride()) applyLanguage(detectSystemLang(), false);
+    });
     initScrollReveal();
   }
+
+  window.TAKEOUT_SITE = {
+    normalizeLang: normalizeLang,
+    detectSystemLang: detectSystemLang,
+    applyLanguage: applyLanguage
+  };
 
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", boot);
