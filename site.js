@@ -29,8 +29,6 @@
     m32: "m32-kingcrab.webp",
     m46: "m46-jewelcake.webp"
   };
-  const WORTHII_URL_CN = "https://apps.apple.com/cn/app/apple-store/id6759552701?pt=128446670&ct=worthii_cn_site_xpromo&mt=8";
-  const WORTHII_URL_GLOBAL = "https://apps.apple.com/app/apple-store/id6758259130?pt=128446670&ct=worthii_us_site_xpromo&mt=8";
   const PRESS_KITCHEN_IDS = ["m01", "m05", "m32", "m46"];
   const DOUYIN_ID = "990588775";
   const PRESS_EMAIL = "moyuziya@163.com";
@@ -657,7 +655,7 @@
   }
 
   /* ========================================================================
-     Live iOS Video Preview Theater + Cross-Promo Links + Press Kit Renderer
+     Live iOS Video Preview Theater + Press Kit Renderer
      ======================================================================== */
   function renderVideoPreview() {
     const dict = t();
@@ -694,13 +692,6 @@
         '</article>';
       }).join("");
     }
-  }
-
-  function updateDynamicLinks() {
-    const worthiiHref = currentLang === "zh-Hans" ? WORTHII_URL_CN : WORTHII_URL_GLOBAL;
-    document.querySelectorAll("[data-worthii-store]").forEach(function (a) {
-      a.setAttribute("href", worthiiHref);
-    });
   }
 
   function renderPressPage() {
@@ -860,9 +851,11 @@
     renderFaqs();
     renderPrivacySections();
     renderPressPage();
-    updateDynamicLinks();
     updateInviteTexts();
     updateRadioUI();
+    try {
+      window.dispatchEvent(new CustomEvent("studio-portfolio:lang", { detail: currentLang }));
+    } catch (_) {}
 
     if (persistAndSync) {
       try { localStorage.setItem(STORAGE_LANG, currentLang); } catch (_) {}

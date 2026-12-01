@@ -45,7 +45,7 @@ window.TAKEOUT_I18N = (function () {
         dusk:     { label: "落日微风", weather: "黄昏 · 橘子晚霞 21°C", track: "落日电台 · Dusk Radio" },
         midnight: { label: "深夜雨声", weather: "子夜 · 窗外小雨 16°C", track: "深夜雨声 · Midnight Rain" }
       },
-      heroEyebrow: "2.0 会呼吸的城市味觉剧场 · IPHONE & IPAD",
+      heroEyebrow: "会呼吸的城市味觉剧场 · IPHONE & IPAD",
       heroTitle: "点一份，\n永远不会真的送到的外卖。",
       heroLead: "半夜突然嘴馋，又不想真的破费长胖？推开这 50 家原创小店的门——650 道热气腾腾的美食、会随天色换歌的 Lo-Fi 街角电台，还有“滋滋”吐出来的鎏金纪念小票，零卡路里也能过足干瘾。",
       ctaAppStoreSub: "现已上架 · 免费下载",
@@ -166,8 +166,8 @@ window.TAKEOUT_I18N = (function () {
           motto: "现实里克制了一整周，今晚在纸上当一回挥霍家。", sealText: "典藏"
         }
       ],
-      screensEyebrow: "实机画廊 · V2.0 真实截屏",
-      screensTitle: "每一帧都是真实的 iOS 2.0 实机画面。",
+      screensEyebrow: "实机画廊 · 真实截屏",
+      screensTitle: "每一帧都是真实的 iOS 实机画面。",
       screensLead: "点击任意一张放大细看——会随时间变色的天空、雨夜隐藏秘菜、真实地图骑手穿街、鎏金小票工坊和风味基因雷达。",
       screensTag: "实机截屏",
       screens: [
@@ -244,7 +244,7 @@ window.TAKEOUT_I18N = (function () {
       supContactTitle: "发封邮件就行",
       supContactDesc: "来信时顺手写上设备型号、iOS 版本、出问题的页面和大概时间，能帮我们快很多定位。千万别发家庭门牌、手机号等不需要的隐私信息。",
       // Privacy page
-      priEyebrow: "更新于 2026 年 11 月 29 日 · V2.0 STOREKIT 2 合规更新",
+      priEyebrow: "更新于 2026 年 11 月 29 日 · APPLE STOREKIT 2 合规说明",
       priTitle: "隐私政策",
       priLead: "外卖呢是一款纯娱乐虚拟点餐应用。我们坚持最小化数据原则：不投放第三方广告，不接跨应用追踪 SDK，不卖你的任何信息。",
       priSections: [
@@ -264,7 +264,7 @@ window.TAKEOUT_I18N = (function () {
       previewEyebrow: "实机视频预览 · LIVE IOS CAPTURE",
       previewTitle: "先看一段真机实录，感受街角小馆是怎么活起来的。",
       previewLead: "不用猜动态效果——直接在竖屏真机框里看昼夜天光流转、手绘骑手穿街、以及热敏打印机“滋滋”吐出鎏金纪念小票的完整节奏。",
-      previewBadge: "中文 iOS 2.0 实机录制",
+      previewBadge: "中文 iOS 实机录制",
       previewAudioNote: "打开视频声音时，顶部电台会自动静音避让",
       previewPressLink: "媒体与创作者素材包 →",
       previewBeats: [
@@ -272,22 +272,6 @@ window.TAKEOUT_I18N = (function () {
         { num: "02", title: "真实街区地图 + 灵动岛配送", desc: "选一块你熟悉的街区，看手绘骑手穿街走巷，锁屏灵动岛同步跳动倒计时。" },
         { num: "03", title: "鎏金小票工坊与风味基因雷达", desc: "亲手挑选典藏纸艺与火漆印章，一键存下 1:1 晒单海报，记录你的六维灵魂口味。" }
       ],
-      // Studio Portfolio Cross-Promo Matrix
-      portfolioEyebrow: "MORE FROM YU MO AI LAB · 墨羽工作室作品矩阵",
-      portfolioTitle: "来自同一间独立工作室的另外两件小作品。",
-      portfolioLead: "我们只做自己每天也愿意打开的原生小应用与桌面级治愈游戏，全部 100% 零广告打扰。",
-      portfolioCurrentBadge: "当前作品",
-      portfolioVisitSite: "访问官网",
-      portfolioAppStore: "App Store",
-      portfolioJwmCat: "治愈虚拟点餐剧场 · iOS / iPadOS",
-      portfolioJwmTitle: "外卖呢 · Takeout Odyssey",
-      portfolioJwmDesc: "50 家原创小店、650 道细绘料理、昼夜 Lo-Fi 电台与鎏金小票工坊，零卡零真花销过足嘴瘾。",
-      portfolioKpmnCat: "1897 荒野卡牌生存建造 · iOS / iPadOS",
-      portfolioKpmnTitle: "堆叠传说 · Stacking Legends",
-      portfolioKpmnDesc: "326 张油画卡牌、2.5D 铜线桌面自动化产线、5 大无重复流派构筑与 12 位多阶段首领，零广告零抽卡。",
-      portfolioWorthiiCat: "工时换算与理性冷静舱 · iOS",
-      portfolioWorthiiTitle: "值得么 · Worthii",
-      portfolioWorthiiDesc: "下单前 3 秒把标价倒进流沙沙漏，换算成真实打工小时；把冲动封进结霜冷静舱，让 14 只京都水彩萌宠替你守住时间。",
       // Verified Social Hub
       socialTitle: "墨羽工作室 · 官方频道",
       socialYoutube: "YouTube · @YuMoAILab",
@@ -300,7 +284,7 @@ window.TAKEOUT_I18N = (function () {
       // Support Community Card
       supCommunityEyebrow: "官方频道与创作者动态",
       supCommunityTitle: "也可以在这些官方主页找到我们",
-      supCommunityDesc: "版本实机演示、新店预告与幕后开发日志都在以下已验证官方账号同步发布。",
+      supCommunityDesc: "实机演示、新店预告与幕后开发日志都在以下已验证官方账号同步发布。",
       // Press Kit Page
       pressEyebrow: "媒体与创作者资料包 · PRESS KIT 2026",
       pressTitle: "外卖呢 · Takeout Odyssey 媒体包",
@@ -323,7 +307,7 @@ window.TAKEOUT_I18N = (function () {
       pressPitchTitle: "一键复制 · 一句话卖点与故事简介",
       pressPitchSub: "适合报道导语、视频口播开场、App 推荐卡片与社交发帖直接引用。",
       pressPitchHook: "「点一份永远不会真的送到的外卖——50 家原创小店、650 道细绘料理、昼夜 Lo-Fi 电台与鎏金小票工坊，用 0 卡路里和 0 真实花销，治愈每一次深夜嘴馋。」",
-      pressPitchBody: "由独立工作室 YU MO AI LAB / 墨羽工作室原生打造的《外卖呢 · Takeout Odyssey》2.0 是一座装在 iPhone 与 iPad 里的“会呼吸的城市味觉剧场”。应用会随晨光、午市、落日与子夜细雨切换光线和街角 Lo-Fi 配乐；玩家既可以点二十块的深夜热粥，也能在纸上豪掷十八万点下蓝宝石皇冠蛋糕，看着手绘骑手在真实街区地图与灵动岛上奔向自己，最后用热敏打印机“滋滋”打出一张带火漆印章的收藏级鎏金纪念小票。全端 100% 零广告、纯虚拟娱乐、无任何现金价值。",
+      pressPitchBody: "由独立工作室 YU MO AI LAB / 墨羽工作室原生打造的《外卖呢 · Takeout Odyssey》是一座装在 iPhone 与 iPad 里的“会呼吸的城市味觉剧场”。应用会随晨光、午市、落日与子夜细雨切换光线和街角 Lo-Fi 配乐；玩家既可以点二十块的深夜热粥，也能在纸上豪掷十八万点下蓝宝石皇冠蛋糕，看着手绘骑手在真实街区地图与灵动岛上奔向自己，最后用热敏打印机“滋滋”打出一张带火漆印章的收藏级鎏金纪念小票。全端 100% 零广告、纯虚拟娱乐、无任何现金价值。",
       pressCopyPitch: "复制完整简介",
       pressPitchCopied: "已复制简介文案 ✓",
       pressHighlightsTitle: "编辑与创作者亮点速记",
@@ -341,11 +325,11 @@ window.TAKEOUT_I18N = (function () {
       pressDownloadBtn: "下载素材",
       pressGroupBrand: "品牌图标与主视觉 · Brand & Key Art",
       pressGroupVideos: "官方竖屏 iOS 实机预览视频 · App Store Preview Videos",
-      pressGroupScreens: "v2.0 实机截屏（自动匹配当前语言）· Real v2.0 Screenshots",
+      pressGroupScreens: "实机截屏（自动匹配当前语言）· Real iOS Screenshots",
       pressGroupKitchens: "精选原创厨房插画 · Original Kitchen Artwork",
       pressAssetIconTitle: "App 图标（高清 PNG）",
       pressAssetIconMeta: "512 × 512 px · PNG · 透明圆角适配",
-      pressAssetHeroTitle: "2.0 城市味觉剧场主视觉横幅",
+      pressAssetHeroTitle: "城市味觉剧场主视觉横幅",
       pressAssetHeroMeta: "1920 × 823 px · WebP · 宽屏封面",
       pressAssetOgTitle: "社交分享 / Open Graph 海报卡",
       pressAssetOgMeta: "1200 × 630 px · JPG · 通用横图",
@@ -399,7 +383,7 @@ window.TAKEOUT_I18N = (function () {
         dusk:     { label: "Dusk Radio", weather: "Dusk · Amber Glow 21°C", track: "Dusk Radio · Sunset Vinyl" },
         midnight: { label: "Midnight Rain", weather: "Midnight · Rainy Glass 16°C", track: "Midnight Rain · Late Broth" }
       },
-      heroEyebrow: "2.0 LIVING TAKEOUT THEATER · IPHONE & IPAD",
+      heroEyebrow: "LIVING TAKEOUT THEATER · IPHONE & IPAD",
       heroTitle: "Order Anything.\nZero Delivery. All Vibes.",
       heroLead: "Late-night cravings without the real bill or the guilt. Wander through 50 original kitchens, 650 illustrated dishes, a circadian Lo-Fi radio, and a thermal receipt printer that spits out gold-foil keepsakes—no real food, pure comfort.",
       ctaAppStoreSub: "Live Now · Free Download",
@@ -520,7 +504,7 @@ window.TAKEOUT_I18N = (function () {
           motto: "You budgeted all week—splurge wildly on paper tonight.", sealText: "ROYAL"
         }
       ],
-      screensEyebrow: "REAL APP GALLERY · IOS 2.0 CAPTURES",
+      screensEyebrow: "REAL APP GALLERY · LIVE IOS CAPTURES",
       screensTitle: "Straight from iPhone & iPad—zero fake mockups.",
       screensLead: "Tap any shot to inspect up close: circadian sky lighting, hidden rainy-night dishes, hand-drawn map couriers, foil receipts, and your Taste Radar.",
       screensTag: "REAL APP CAPTURE",
@@ -594,7 +578,7 @@ window.TAKEOUT_I18N = (function () {
       supContactEyebrow: "STILL STUCK?",
       supContactTitle: "Drop us a note",
       supContactDesc: "Include your device model, iOS version, the screen where it happened, and roughly when. Please skip street numbers, phone numbers, or other unnecessary personal details.",
-      priEyebrow: "UPDATED NOVEMBER 29, 2026 · V2.0 STOREKIT 2",
+      priEyebrow: "UPDATED NOVEMBER 29, 2026 · APPLE STOREKIT 2",
       priTitle: "Privacy Policy",
       priLead: "Takeout Odyssey is a simulated virtual takeout entertainment app. We minimize data, show zero ads, and never track you across apps or websites.",
       priSections: [
@@ -613,8 +597,8 @@ window.TAKEOUT_I18N = (function () {
       // Live App Video Preview Theater
       previewEyebrow: "LIVE APP PREVIEW · REAL IOS CAPTURE",
       previewTitle: "Watch the street come alive before you place a single virtual order.",
-      previewLead: "No staged renders—this vertical capture shows real iOS 2.0 daylight transitions, hand-drawn map couriers, and the thermal receipt printer rolling out gold-foil keepsakes.",
-      previewBadge: "English iOS 2.0 Capture",
+      previewLead: "No staged renders—this vertical capture shows real iOS daylight transitions, hand-drawn map couriers, and the thermal receipt printer rolling out gold-foil keepsakes.",
+      previewBadge: "English Live iOS Capture",
       previewAudioNote: "Unmuting the video automatically pauses the corner Lo-Fi radio",
       previewPressLink: "Press & Creator Kit →",
       previewBeats: [
@@ -622,22 +606,6 @@ window.TAKEOUT_I18N = (function () {
         { num: "02", title: "Real Neighborhood Maps & Dynamic Island", desc: "Pick a familiar block, watch hand-drawn riders weave toward you, and follow the live countdown right on your Lock Screen." },
         { num: "03", title: "Collector Foil Receipts & Taste DNA", desc: "Pair archival paper stocks with wax seals, export 1:1 souvenir posters, and chart your six-axis comfort-food radar." }
       ],
-      // Studio Portfolio Cross-Promo Matrix
-      portfolioEyebrow: "MORE FROM YU MO AI LAB · STUDIO PORTFOLIO",
-      portfolioTitle: "Two more handcrafted creations from the same indie studio.",
-      portfolioLead: "Native Apple apps and cozy pocket worlds we built for ourselves first—always clean, thoughtful, and 100% ad-free on iOS.",
-      portfolioCurrentBadge: "Currently Viewing",
-      portfolioVisitSite: "Official Site",
-      portfolioAppStore: "App Store",
-      portfolioJwmCat: "Cozy Virtual Takeout Theater · iOS & iPadOS",
-      portfolioJwmTitle: "Takeout Odyssey",
-      portfolioJwmDesc: "50 original kitchens, 650 dishes, circadian Lo-Fi radio, and a gold-foil receipt atelier—pure zero-calorie comfort.",
-      portfolioKpmnCat: "1897 Frontier Card Survival · iOS & iPadOS",
-      portfolioKpmnTitle: "Stacking Legends: Card Craft",
-      portfolioKpmnDesc: "326 oil-painted cards, live copper-wire tabletop automation, 5 non-duplicate buildcraft archetypes, and 12 multi-phase frontier bosses.",
-      portfolioWorthiiCat: "Work-Hours & Anti-Impulse App · iOS",
-      portfolioWorthiiTitle: "Worthii",
-      portfolioWorthiiDesc: "Turn any price tag into real hours of your life in 3 seconds, then park cravings inside a frosted Cooling Zone with 14 Kyoto-watercolor companions.",
       // Verified Social Hub
       socialTitle: "YU MO AI LAB · Official Channels",
       socialYoutube: "YouTube · @YuMoAILab",
@@ -650,7 +618,7 @@ window.TAKEOUT_I18N = (function () {
       // Support Community Card
       supCommunityEyebrow: "OFFICIAL CHANNELS",
       supCommunityTitle: "Follow updates & devlogs from YU MO AI LAB",
-      supCommunityDesc: "Release trailers, behind-the-scenes craft notes, and new kitchen teasers live on our verified studio profiles below.",
+      supCommunityDesc: "Gameplay trailers, behind-the-scenes craft notes, and new kitchen teasers live on our verified studio profiles below.",
       // Press Kit Page
       pressEyebrow: "PRESS & CREATOR KIT · 2026",
       pressTitle: "Takeout Odyssey Press Kit",
@@ -673,7 +641,7 @@ window.TAKEOUT_I18N = (function () {
       pressPitchTitle: "Copy-Ready Story Pitch",
       pressPitchSub: "Drop straight into roundups, App of the Day notes, newsletters, or video intros.",
       pressPitchHook: "\"Order anything from 50 original kitchens—zero real bill, zero calories, all late-night cozy vibes.\"",
-      pressPitchBody: "Crafted natively for iPhone and iPad by indie studio YU MO AI LAB, Takeout Odyssey 2.0 is a living virtual takeout theater. Its lighting and corner Lo-Fi radio drift from warm dawn cafe pours to rainy midnight alleys; players can browse 650 illustrated dishes—from humble $6 congee to a $23,600 sapphire crown cake—watch hand-drawn riders deliver across real neighborhood maps and Dynamic Island, and print gold-foil keepsake receipts stamped with wax seals. 100% ad-free pure simulation with zero cash value.",
+      pressPitchBody: "Crafted natively for iPhone and iPad by indie studio YU MO AI LAB, Takeout Odyssey is a living virtual takeout theater. Its lighting and corner Lo-Fi radio drift from warm dawn cafe pours to rainy midnight alleys; players can browse 650 illustrated dishes—from humble $6 congee to a $23,600 sapphire crown cake—watch hand-drawn riders deliver across real neighborhood maps and Dynamic Island, and print gold-foil keepsake receipts stamped with wax seals. 100% ad-free pure simulation with zero cash value.",
       pressCopyPitch: "Copy Story Pitch",
       pressPitchCopied: "Pitch Copied ✓",
       pressHighlightsTitle: "Editorial & Creator Highlights",
@@ -691,11 +659,11 @@ window.TAKEOUT_I18N = (function () {
       pressDownloadBtn: "Download",
       pressGroupBrand: "Brand Icons & Key Art",
       pressGroupVideos: "Official Vertical iOS Preview Videos (EN & ZH)",
-      pressGroupScreens: "Real v2.0 App Store Screenshots (Localized)",
+      pressGroupScreens: "Real iOS App Store Screenshots (Localized)",
       pressGroupKitchens: "Curated Kitchen Artwork",
       pressAssetIconTitle: "App Icon (Hi-Res PNG)",
       pressAssetIconMeta: "512 × 512 px · PNG · App Store Master",
-      pressAssetHeroTitle: "2.0 Living Theater Hero Banner",
+      pressAssetHeroTitle: "Living Theater Hero Banner",
       pressAssetHeroMeta: "1920 × 823 px · WebP · Widescreen Key Art",
       pressAssetOgTitle: "Social Share / Open Graph Card",
       pressAssetOgMeta: "1200 × 630 px · JPG · Editorial Cover",
@@ -749,7 +717,7 @@ window.TAKEOUT_I18N = (function () {
         dusk:     { label: "노을 라디오", weather: "노을 · 붉은 저녁바람 21°C", track: "노을 라디오 · Dusk Radio" },
         midnight: { label: "심야 빗소리", weather: "심야 · 창밖 밤비 16°C", track: "심야 빗소리 · Midnight Rain" }
       },
-      heroEyebrow: "2.0 감성 가상 배달 극장 · IPHONE & IPAD",
+      heroEyebrow: "감성 가상 배달 극장 · IPHONE & IPAD",
       heroTitle: "결제도 칼로리도 없이,\n야식 감성만 꽉 채워 주문해요.",
       heroLead: "밤늦게 뭐가 너무 먹고 싶은데 지갑도 체중도 신경 쓰일 때 있죠. 오리지널 맛집 50곳과 요리 650종, 시간마다 분위기가 바뀌는 Lo-Fi 라디오, 지잉— 출력되는 골드포일 기념 영수증까지. 진짜 배달은 안 오지만 기분은 확실히 풀려요.",
       ctaAppStoreSub: "출시 완료 · 무료 다운로드",
@@ -870,7 +838,7 @@ window.TAKEOUT_I18N = (function () {
           motto: "현실에선 아껴 썼으니, 영수증 위에서만은 마음껏 플렉스!", sealText: "소장"
         }
       ],
-      screensEyebrow: "실제 앱 스크린샷 · IOS 2.0",
+      screensEyebrow: "실제 앱 스크린샷 · LIVE IOS",
       screensTitle: "포장 없는 진짜 아이폰 · 아이패드 실기 화면.",
       screensLead: "카드를 클릭해 크게 보세요. 시간따라 변하는 하늘, 비 오는 날 히든 메뉴, 지도 위 손그림 라이더, 골드포일 영수증과 취향 레이더까지.",
       screensTag: "실기 스크린샷",
@@ -944,7 +912,7 @@ window.TAKEOUT_I18N = (function () {
       supContactEyebrow: "더 도움이 필요하신가요?",
       supContactTitle: "메일로 편하게 알려주세요",
       supContactDesc: "기기 모델, iOS 버전, 문제가 생긴 화면과 대략적인 시간만 적어주시면 빠르게 확인해 드려요. 상세 주소나 전화번호 같은 민감한 개인정보는 보내지 마세요.",
-      priEyebrow: "2026년 11월 29일 업데이트 · V2.0 STOREKIT 2",
+      priEyebrow: "2026년 11월 29일 시행 · APPLE STOREKIT 2",
       priTitle: "개인정보 처리방침",
       priLead: "배달왔나요?(Takeout Odyssey)는 순수 가상 배달 엔터테인먼트 앱입니다. 최소한의 데이터만 다루며, 광고와 앱 간 추적을 일절 하지 않습니다.",
       priSections: [
@@ -963,8 +931,8 @@ window.TAKEOUT_I18N = (function () {
       // Live App Video Preview Theater
       previewEyebrow: "실기 영상 미리보기 · LIVE IOS CAPTURE",
       previewTitle: "가상 주문을 넣기 전에, 살아 움직이는 야식 극장을 먼저 보세요.",
-      previewLead: "연출된 가짜 영상이 아니에요. 실제 iOS 2.0에서 시간 따라 바뀌는 하늘, 동네 지도를 달리는 손그림 라이더, 골드포일 영수증이 출력되는 순간까지 그대로 담았어요.",
-      previewBadge: "영문 iOS 2.0 실기 녹화",
+      previewLead: "연출된 가짜 영상이 아니에요. 실제 iOS에서 시간 따라 바뀌는 하늘, 동네 지도를 달리는 손그림 라이더, 골드포일 영수증이 출력되는 순간까지 그대로 담았어요.",
+      previewBadge: "영문 iOS 실기 녹화",
       previewAudioNote: "영상 소리를 켜면 상단 Lo-Fi 라디오가 자동으로 잠시 멈춰요",
       previewPressLink: "프레스 & 크리에이터 자료 →",
       previewBeats: [
@@ -972,22 +940,6 @@ window.TAKEOUT_I18N = (function () {
         { num: "02", title: "실제 동네 지도 & 다이나믹 아일랜드", desc: "익숙한 동네를 고르면 손그림 라이더가 골목을 누비고, 잠금 화면 다이나믹 아일랜드가 카운트다운을 보여줘요." },
         { num: "03", title: "골드포일 영수증 공방 & 미식 레이더", desc: "9가지 종이와 왁스 실링을 조합해 1:1 공유 카드를 저장하고, 나만의 6축 입맛 취향을 확인해 보세요." }
       ],
-      // Studio Portfolio Cross-Promo Matrix
-      portfolioEyebrow: "MORE FROM YU MO AI LAB · 스튜디오 작품 라인업",
-      portfolioTitle: "같은 인디 스튜디오에서 정성껏 만든 또 다른 작품들이에요.",
-      portfolioLead: "우리가 매일 직접 켜고 싶은 네이티브 앱과 아늑한 게임만 만듭니다. iOS에서는 언제나 광고 0%로 깔끔하게요.",
-      portfolioCurrentBadge: "현재 보는 중",
-      portfolioVisitSite: "공식 사이트",
-      portfolioAppStore: "App Store",
-      portfolioJwmCat: "감성 가상 배달 극장 · iOS / iPadOS",
-      portfolioJwmTitle: "배달왔나요? · Takeout Odyssey",
-      portfolioJwmDesc: "오리지널 맛집 50곳, 요리 650종, 시간대 Lo-Fi 라디오와 골드포일 영수증 공방으로 칼로리 제로 대리만족.",
-      portfolioKpmnCat: "1897 황야 카드 생존 & 자동화 · iOS / iPadOS",
-      portfolioKpmnTitle: "스태킹 레전드 · Stacking Legends",
-      portfolioKpmnDesc: "유화풍 카드 326장, 구리선 탁상 자동화 라인, 중복 없는 5대 빌드와 12명의 멀티 페이즈 보스. 광고·뽑기 없는 100% 오프라인.",
-      portfolioWorthiiCat: "근무시간 환산 & 충동구매 쿨다운 · iOS",
-      portfolioWorthiiTitle: "Worthii · 워디",
-      portfolioWorthiiDesc: "결제 전 3초 만에 가격을 나의 근무시간으로 환산해 주는 앱. 흔들리는 충동은 쿨다운 캡슐에 맡기고 14종 교토 수채화 펫과 지켜보세요.",
       // Verified Social Hub
       socialTitle: "YU MO AI LAB · 공식 채널",
       socialYoutube: "YouTube · @YuMoAILab",
@@ -1000,7 +952,7 @@ window.TAKEOUT_I18N = (function () {
       // Support Community Card
       supCommunityEyebrow: "공식 채널 & 개발 소식",
       supCommunityTitle: "YU MO AI LAB 공식 채널에서도 만나요",
-      supCommunityDesc: "신규 업데이트 영상, 제작 비하인드, 새 맛집 예고는 아래 검증된 공식 계정에서 가장 먼저 올라옵니다.",
+      supCommunityDesc: "실기 플레이 영상, 제작 비하인드, 새 맛집 예고는 아래 검증된 공식 계정에서 가장 먼저 올라옵니다.",
       // Press Kit Page
       pressEyebrow: "미디어 & 크리에이터 자료 · PRESS KIT 2026",
       pressTitle: "배달왔나요? · Takeout Odyssey 프레스 킷",
@@ -1023,7 +975,7 @@ window.TAKEOUT_I18N = (function () {
       pressPitchTitle: "원클릭 복사 · 한 줄 훅 & 스토리 피치",
       pressPitchSub: "기사 리드문, 앱 추천 카드, 유튜브 오프닝 멘트로 바로 활용하실 수 있어요.",
       pressPitchHook: "「결제도 칼로리도 0%—50곳 오리지널 맛집, 650종 요리, 시간대 Lo-Fi 라디오와 골드포일 영수증으로 채우는 심야 대리만족 극장.」",
-      pressPitchBody: "인디 스튜디오 YU MO AI LAB이 iPhone과 iPad 네이티브로 만든 ‘배달왔나요? (Takeout Odyssey) 2.0’은 손안에서 숨 쉬는 가상 배달 극장입니다. 새벽 카페 햇살부터 심야 빗소리까지 4가지 시간대 조명과 Lo-Fi 음악이 자연스럽게 흐르고, 6달러 새벽 죽부터 2만 3천 달러 사파이어 티아라 케이크까지 650종의 요리를 마음껏 고를 수 있습니다. 실제 동네 지도와 다이나믹 아일랜드 위를 달리는 손그림 라이더, 왁스 도장을 꾹 찍어내는 골드포일 영수증 공방까지—광고 없이 즐기는 순수 가상 엔터테인먼트입니다.",
+      pressPitchBody: "인디 스튜디오 YU MO AI LAB이 iPhone과 iPad 네이티브로 만든 ‘배달왔나요? (Takeout Odyssey)’는 손안에서 숨 쉬는 가상 배달 극장입니다. 새벽 카페 햇살부터 심야 빗소리까지 4가지 시간대 조명과 Lo-Fi 음악이 자연스럽게 흐르고, 6달러 새벽 죽부터 2만 3천 달러 사파이어 티아라 케이크까지 650종의 요리를 마음껏 고를 수 있습니다. 실제 동네 지도와 다이나믹 아일랜드 위를 달리는 손그림 라이더, 왁스 도장을 꾹 찍어내는 골드포일 영수증 공방까지—광고 없이 즐기는 순수 가상 엔터테인먼트입니다.",
       pressCopyPitch: "스토리 소개글 복사",
       pressPitchCopied: "소개글 복사 완료 ✓",
       pressHighlightsTitle: "에디터 & 크리에이터 핵심 포인트",
@@ -1041,11 +993,11 @@ window.TAKEOUT_I18N = (function () {
       pressDownloadBtn: "다운로드",
       pressGroupBrand: "브랜드 아이콘 & 키 아트",
       pressGroupVideos: "공식 세로형 iOS 실기 미리보기 영상 (영문 / 중문)",
-      pressGroupScreens: "v2.0 실제 App Store 스크린샷 (현재 언어 맞춤)",
+      pressGroupScreens: "실제 iOS App Store 스크린샷 (현재 언어 맞춤)",
       pressGroupKitchens: "오리지널 주방 아트워크",
       pressAssetIconTitle: "앱 아이콘 (고해상도 PNG)",
       pressAssetIconMeta: "512 × 512 px · PNG · 마스터 원본",
-      pressAssetHeroTitle: "2.0 리빙 극장 메인 배너",
+      pressAssetHeroTitle: "리빙 극장 메인 배너",
       pressAssetHeroMeta: "1920 × 823 px · WebP · 와이드 키 아트",
       pressAssetOgTitle: "소셜 공유 / Open Graph 카드",
       pressAssetOgMeta: "1200 × 630 px · JPG · 커버 이미지",
@@ -1099,7 +1051,7 @@ window.TAKEOUT_I18N = (function () {
         dusk:     { label: "夕暮れラジオ", weather: "夕 · 茜空 21°C", track: "夕暮れラジオ · Dusk Radio" },
         midnight: { label: "深夜の雨音", weather: "深夜 · 窓辺の雨 16°C", track: "深夜の雨音 · Midnight Rain" }
       },
-      heroEyebrow: "2.0 呼吸する妄想デリバリー劇場 · IPHONE & IPAD",
+      heroEyebrow: "呼吸する妄想デリバリー劇場 · IPHONE & IPAD",
       heroTitle: "届かないのに、\nなんだか満たされる夜。",
       heroLead: "真夜中にふとお腹が空いたけれど、お財布もカロリーも守りたい。そんな夜は50軒の架空キッチンと650品のごちそうへ。時間帯で表情が変わるLo-Fiラジオと、ジーッと出てくる箔押しレシートで、0kcalの幸せをどうぞ。",
       ctaAppStoreSub: "配信中 · 無料ダウンロード",
@@ -1220,7 +1172,7 @@ window.TAKEOUT_I18N = (function () {
           motto: "今週ずっと節約したぶん、今夜は紙の上だけで大富豪。", sealText: "特装"
         }
       ],
-      screensEyebrow: "実機スクリーンショット · IOS 2.0",
+      screensEyebrow: "実機スクリーンショット · LIVE IOS",
       screensTitle: "すべて iPhone・iPad のリアルな実機画面。",
       screensLead: "タップで拡大表示。移ろう空の色、雨夜の裏メニュー、地図を駆ける手描き配達員、箔押しレシート、味覚レーダーまで。",
       screensTag: "実機画面",
@@ -1294,7 +1246,7 @@ window.TAKEOUT_I18N = (function () {
       supContactEyebrow: "解決しないときは",
       supContactTitle: "メールでお気軽にどうぞ",
       supContactDesc: "お使いの機種・iOSバージョン・画面名・発生時刻を添えていただけるとスムーズです。番地や電話番号など不要な個人情報は送らないでください。",
-      priEyebrow: "2026年11月29日改定 · V2.0 STOREKIT 2",
+      priEyebrow: "2026年11月29日改定 · APPLE STOREKIT 2",
       priTitle: "プライバシーポリシー",
       priLead: "デリバリーまだ？（Takeout Odyssey）は仮想デリバリー体験アプリです。データ利用を最小限に抑え、広告表示やアプリ横断トラッキングは一切行いません。",
       priSections: [
@@ -1313,8 +1265,8 @@ window.TAKEOUT_I18N = (function () {
       // Live App Video Preview Theater
       previewEyebrow: "実機ムービー · LIVE IOS CAPTURE",
       previewTitle: "まずは実機映像で、街角の灯りと音をのぞいてみて。",
-      previewLead: "盛った合成映像ではありません。実際のiOS 2.0で移ろう空模様、地図を駆ける手描き配達員、箔押しレシートがジーッと出てくる心地よいテンポをそのまま収めました。",
-      previewBadge: "英語版 iOS 2.0 実機キャプチャ",
+      previewLead: "盛った合成映像ではありません。実際のiOSで移ろう空模様、地図を駆ける手描き配達員、箔押しレシートがジーッと出てくる心地よいテンポをそのまま収めました。",
+      previewBadge: "英語版 iOS 実機キャプチャ",
       previewAudioNote: "動画の音声をオンにすると、上部Lo-Fiラジオは自動で一時停止します",
       previewPressLink: "プレス＆配信者向け素材 →",
       previewBeats: [
@@ -1322,22 +1274,6 @@ window.TAKEOUT_I18N = (function () {
         { num: "02", title: "実マップ演出＆ダイナミックアイランド", desc: "馴染みの街を選ぶと手描き配達員が路地を走り、ロック画面のダイナミックアイランドで到着を見守れます。" },
         { num: "03", title: "箔押しレシート工房＆味覚レーダー", desc: "9種の紙質と6種のシーリング印で1:1シェアカードを作成。6軸の好みレーダーも育ちます。" }
       ],
-      // Studio Portfolio Cross-Promo Matrix
-      portfolioEyebrow: "MORE FROM YU MO AI LAB · スタジオ作品一覧",
-      portfolioTitle: "同じインディースタジオから生まれた、もう2つの作品。",
-      portfolioLead: "自分たちが毎日開きたくなるAppleネイティブアプリと心地よいポケットゲームだけを、iOS広告ゼロで丁寧につくっています。",
-      portfolioCurrentBadge: "閲覧中",
-      portfolioVisitSite: "公式サイト",
-      portfolioAppStore: "App Store",
-      portfolioJwmCat: "妄想デリバリー劇場 · iOS / iPadOS",
-      portfolioJwmTitle: "デリバリーまだ？ · Takeout Odyssey",
-      portfolioJwmDesc: "50軒の架空キッチン、650品の料理、時間帯Lo-Fiラジオと箔押しレシート工房。0kcalで満たされる夜を。",
-      portfolioKpmnCat: "1897 荒野カード開拓＆自動化 · iOS / iPadOS",
-      portfolioKpmnTitle: "スタッキング・レジェンド",
-      portfolioKpmnDesc: "326枚の油彩カード、銅線をつなぐ卓上自動化ライン、重複なしの5大ビルドと12体の多段階ボス。広告なし・ガチャなしの買い切り体験。",
-      portfolioWorthiiCat: "時間コスト換算＆衝動買いクールダウン · iOS",
-      portfolioWorthiiTitle: "Worthii · 時間コスト家計",
-      portfolioWorthiiDesc: "ポチる前に3秒で価格を自分の労働時間へ換算。迷った買い物は霜ガラスの冷静カプセルへ預け、14匹の京都水彩ペットと静かに見守ります。",
       // Verified Social Hub
       socialTitle: "YU MO AI LAB · 公式チャンネル",
       socialYoutube: "YouTube · @YuMoAILab",
@@ -1350,7 +1286,7 @@ window.TAKEOUT_I18N = (function () {
       // Support Community Card
       supCommunityEyebrow: "公式チャンネル",
       supCommunityTitle: "YU MO AI LAB の最新情報はこちらから",
-      supCommunityDesc: "アップデート映像、制作メモ、新しいキッチンの予告は下記の公式アカウントで発信しています。",
+      supCommunityDesc: "実機プレイ映像、制作メモ、新しいキッチンの予告は下記の公式アカウントで発信しています。",
       // Press Kit Page
       pressEyebrow: "メディア・配信者向け資料 · PRESS KIT 2026",
       pressTitle: "デリバリーまだ？ · Takeout Odyssey プレスキット",
@@ -1373,7 +1309,7 @@ window.TAKEOUT_I18N = (function () {
       pressPitchTitle: "ワンクリックコピー · 紹介キャッチ＆ストーリー",
       pressPitchSub: "記事のリード文、おすすめアプリ紹介、動画の冒頭ナレーションにそのままご利用いただけます。",
       pressPitchHook: "「届かないのに、なんだか満たされる——50軒の架空キッチン、650品のごちそう、時間帯Lo-Fiラジオと箔押しレシートで楽しむ0kcalの妄想デリバリー劇場。」",
-      pressPitchBody: "インディースタジオ YU MO AI LAB が iPhone・iPad ネイティブで贈る『デリバリーまだ？（Takeout Odyssey）2.0』は、時間と呼吸する仮想デリバリー劇場です。朝焼けのカフェから深夜の雨音まで空模様とLo-Fiラジオが移ろい、気軽な深夜粥からサファイア王冠ケーキまで650品を気ままに注文ごっこ。実マップとダイナミックアイランドを駆ける手描き配達員を見守り、最後はシーリング印入りの箔押し記念レシートを印刷してコレクションできます。広告ゼロ、現金価値なしの純粋な癒やし体験です。",
+      pressPitchBody: "インディースタジオ YU MO AI LAB が iPhone・iPad ネイティブで贈る『デリバリーまだ？（Takeout Odyssey）』は、時間と呼吸する仮想デリバリー劇場です。朝焼けのカフェから深夜の雨音まで空模様とLo-Fiラジオが移ろい、気軽な深夜粥からサファイア王冠ケーキまで650品を気ままに注文ごっこ。実マップとダイナミックアイランドを駆ける手描き配達員を見守り、最後はシーリング印入りの箔押し記念レシートを印刷してコレクションできます。広告ゼロ、現金価値なしの純粋な癒やし体験です。",
       pressCopyPitch: "紹介文をコピー",
       pressPitchCopied: "紹介文をコピーしました ✓",
       pressHighlightsTitle: "記事・動画向けハイライト",
@@ -1391,11 +1327,11 @@ window.TAKEOUT_I18N = (function () {
       pressDownloadBtn: "ダウンロード",
       pressGroupBrand: "アプリアイコン＆キービジュアル",
       pressGroupVideos: "公式縦型 iOS 実機プレビュー動画（英語・中国語）",
-      pressGroupScreens: "v2.0 実機スクリーンショット（表示言語に連動）",
+      pressGroupScreens: "iOS 実機スクリーンショット（表示言語に連動）",
       pressGroupKitchens: "厳選キッチンアートワーク",
       pressAssetIconTitle: "アプリアイコン（高解像度 PNG）",
       pressAssetIconMeta: "512 × 512 px · PNG · 公式マスター",
-      pressAssetHeroTitle: "2.0 メインビジュアルバナー",
+      pressAssetHeroTitle: "メインビジュアルバナー",
       pressAssetHeroMeta: "1920 × 823 px · WebP · ワイドカバー",
       pressAssetOgTitle: "SNSシェア / Open Graph カード",
       pressAssetOgMeta: "1200 × 630 px · JPG · 記事アイキャッチ",
@@ -1449,7 +1385,7 @@ window.TAKEOUT_I18N = (function () {
         dusk:     { label: "落日微風", weather: "傍晚 · 橘紅晚霞 21°C", track: "落日電台 · Dusk Radio" },
         midnight: { label: "深夜雨聲", weather: "子夜 · 窗邊小雨 16°C", track: "深夜雨聲 · Midnight Rain" }
       },
-      heroEyebrow: "2.0 會呼吸的城市味覺劇場 · IPHONE & IPAD",
+      heroEyebrow: "會呼吸的城市味覺劇場 · IPHONE & IPAD",
       heroTitle: "點一桌，\n永遠不會真的送來的療癒外送。",
       heroLead: "半夜突然嘴饞，又不想真的破費變胖？推開這 50 間原創小館的門——650 道熱騰騰的餐點、會跟著天色換歌的街角 Lo-Fi 電台，還有「滋滋」印出來的鎏金紀念收據，零熱量也能大大過癮。",
       ctaAppStoreSub: "現已上架 · 免費下載",
@@ -1570,8 +1506,8 @@ window.TAKEOUT_I18N = (function () {
           motto: "現實裡克制了一整週，今晚在紙上當一回揮霍家。", sealText: "典藏"
         }
       ],
-      screensEyebrow: "實機畫廊 · V2.0 真實截圖",
-      screensTitle: "每一張都是 iOS 2.0 實機真實畫面。",
+      screensEyebrow: "實機畫廊 · 真實截圖",
+      screensTitle: "每一張都是真實的 iOS 實機畫面。",
       screensLead: "點擊任意一張放大細看——隨時間變色的天光、雨夜隱藏私房菜、真實地圖外送員穿街、鎏金收據工坊與風味基因雷達。",
       screensTag: "實機截圖",
       screens: [
@@ -1644,7 +1580,7 @@ window.TAKEOUT_I18N = (function () {
       supContactEyebrow: "還是沒解決？直接聯絡作者",
       supContactTitle: "寄封 Email 給我們",
       supContactDesc: "來信時附上裝置型號、iOS 版本、發生問題的畫面與大約時間，能幫我們更快排除狀況。請勿傳送詳細門牌、電話號碼等非必要個人資訊。",
-      priEyebrow: "更新於 2026 年 11 月 29 日 · V2.0 STOREKIT 2 合規更新",
+      priEyebrow: "更新於 2026 年 11 月 29 日 · APPLE STOREKIT 2 合規說明",
       priTitle: "隱私權政策",
       priLead: "外送來了沒是一款純模擬虛擬外送娛樂應用。我們落實資料最小化原則：不放第三方廣告，不跨 App 追蹤，不販售任何個人資料。",
       priSections: [
@@ -1664,7 +1600,7 @@ window.TAKEOUT_I18N = (function () {
       previewEyebrow: "實機影片預覽 · LIVE IOS CAPTURE",
       previewTitle: "先看一段實機畫面，感受街角小館怎麼亮起來。",
       previewLead: "不用靠想像——直接在這支直式 iPhone 實機預覽裡，看晝夜天色切換、手繪外送員穿過街區，以及感熱印表機「滋滋」印出鎏金紀念收據的完整節奏。",
-      previewBadge: "中文 iOS 2.0 實機錄製",
+      previewBadge: "中文 iOS 實機錄製",
       previewAudioNote: "開啟影片聲音時，頂部電台會自動靜音避讓",
       previewPressLink: "媒體與創作者資料包 →",
       previewBeats: [
@@ -1672,22 +1608,6 @@ window.TAKEOUT_I18N = (function () {
         { num: "02", title: "真實街區地圖＋動態島即時倒數", desc: "選一處熟悉街區，看手繪外送員一路穿街而來，鎖定螢幕的動態島也會同步更新。" },
         { num: "03", title: "鎏金收據工坊與六維風味雷達", desc: "搭配 9 款典藏紙材與火漆印章匯出 1:1 曬單海報，記錄越點越懂你的靈魂口味。" }
       ],
-      // Studio Portfolio Cross-Promo Matrix
-      portfolioEyebrow: "MORE FROM YU MO AI LAB · 墨羽工作室作品矩陣",
-      portfolioTitle: "來自同一間獨立工作室的另外兩款作品。",
-      portfolioLead: "我們只做自己每天都想打開的原生小工具與療癒口袋遊戲，在 iOS 端始終堅持 100% 無廣告。",
-      portfolioCurrentBadge: "目前瀏覽中",
-      portfolioVisitSite: "前往官網",
-      portfolioAppStore: "App Store",
-      portfolioJwmCat: "療癒虛擬外送劇場 · iOS / iPadOS",
-      portfolioJwmTitle: "外送來了沒 · Takeout Odyssey",
-      portfolioJwmDesc: "50 間原創小館、650 道精繪餐點、晝夜 Lo-Fi 電台與鎏金收據工坊，零熱量零真花費大大解饞。",
-      portfolioKpmnCat: "1897 荒野卡牌生存建造 · iOS / iPadOS",
-      portfolioKpmnTitle: "堆疊傳說 · Stacking Legends",
-      portfolioKpmnDesc: "326 張油畫卡牌、2.5D 銅線桌面自動產線、5 大零重複牌組羈絆與 12 位多階段頭目，無廣告無抽卡。",
-      portfolioWorthiiCat: "工時換算與理性冷靜艙 · iOS",
-      portfolioWorthiiTitle: "值得麼 · Worthii",
-      portfolioWorthiiDesc: "結帳前 3 秒把標價倒進流沙沙漏，換算成真實上班工時；把一時衝動封進霧面冷靜艙，讓 14 隻京都水彩萌寵陪你守住時間。",
       // Verified Social Hub
       socialTitle: "墨羽工作室 · 官方頻道",
       socialYoutube: "YouTube · @YuMoAILab",
@@ -1700,7 +1620,7 @@ window.TAKEOUT_I18N = (function () {
       // Support Community Card
       supCommunityEyebrow: "官方頻道與開發動態",
       supCommunityTitle: "也能在這些官方帳號找到我們",
-      supCommunityDesc: "版本實機影片、新小館預告與開發筆記都在以下已驗證官方頻道同步更新。",
+      supCommunityDesc: "實機影片、新小館預告與開發筆記都在以下已驗證官方頻道同步更新。",
       // Press Kit Page
       pressEyebrow: "媒體與創作者資料包 · PRESS KIT 2026",
       pressTitle: "外送來了沒 · Takeout Odyssey 媒體資料包",
@@ -1723,7 +1643,7 @@ window.TAKEOUT_I18N = (function () {
       pressPitchTitle: "一鍵複製 · 一句話亮點與故事簡介",
       pressPitchSub: "可直接貼入報導導言、App 推薦專欄、電子報或影片開場腳本。",
       pressPitchHook: "「點一桌永遠不會真的送來的療癒外送——50 間原創小館、650 道餐點、晝夜 Lo-Fi 電台與鎏金收據工坊，零熱量零花費撫慰每一次深夜嘴饞。」",
-      pressPitchBody: "由獨立工作室 YU MO AI LAB / 墨羽工作室以 Apple 原生技術打造的《外送來了沒 · Takeout Odyssey》2.0，是一座住在 iPhone 與 iPad 裡的「會呼吸的城市味覺劇場」。從清晨咖啡光到深夜窗邊雨聲，天色與街角 Lo-Fi 電台會隨時間自然切換；玩家既能點一碗平價宵夜粥，也能在紙上豪點十八萬的藍寶石皇冠蛋糕，看著手繪外送員在真實街區地圖與動態島上奔向自己，最後用感熱印表機「滋滋」印出蓋著火漆印章的鎏金紀念收據。全程 100% 無廣告、純虛擬娛樂、無現金價值。",
+      pressPitchBody: "由獨立工作室 YU MO AI LAB / 墨羽工作室以 Apple 原生技術打造的《外送來了沒 · Takeout Odyssey》，是一座住在 iPhone 與 iPad 裡的「會呼吸的城市味覺劇場」。從清晨咖啡光到深夜窗邊雨聲，天色與街角 Lo-Fi 電台會隨時間自然切換；玩家既能點一碗平價宵夜粥，也能在紙上豪點十八萬的藍寶石皇冠蛋糕，看著手繪外送員在真實街區地圖與動態島上奔向自己，最後用感熱印表機「滋滋」印出蓋著火漆印章的鎏金紀念收據。全程 100% 無廣告、純虛擬娛樂、無現金價值。",
       pressCopyPitch: "複製完整簡介",
       pressPitchCopied: "已複製簡介文案 ✓",
       pressHighlightsTitle: "編輯與創作者推薦切角",
@@ -1741,11 +1661,11 @@ window.TAKEOUT_I18N = (function () {
       pressDownloadBtn: "下載素材",
       pressGroupBrand: "品牌圖示與主視覺 · Brand & Key Art",
       pressGroupVideos: "官方直式 iOS 實機預覽影片（英文／中文）",
-      pressGroupScreens: "v2.0 實機截圖（依目前語言自動對應）",
+      pressGroupScreens: "iOS 實機截圖（依目前語言自動對應）",
       pressGroupKitchens: "精選原創小館插畫 · Original Kitchen Artwork",
       pressAssetIconTitle: "App 圖示（高畫質 PNG）",
       pressAssetIconMeta: "512 × 512 px · PNG · 官方原檔",
-      pressAssetHeroTitle: "2.0 城市味覺劇場主視覺橫幅",
+      pressAssetHeroTitle: "城市味覺劇場主視覺橫幅",
       pressAssetHeroMeta: "1920 × 823 px · WebP · 寬螢幕主圖",
       pressAssetOgTitle: "社群分享 / Open Graph 封面卡",
       pressAssetOgMeta: "1200 × 630 px · JPG · 通用橫圖",

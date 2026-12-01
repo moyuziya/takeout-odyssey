@@ -2539,168 +2539,36 @@ html[data-mood="midnight"] .iphone-bezel {
 }
 
 /* ==========================================================================
-   3-Product Studio Cross-Promo Matrix (#studio-portfolio)
+   Dynamic Central Studio Portfolio Widget (#studio-portfolio) Harmonization
    ========================================================================== */
-.portfolio-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 20px;
-}
-
-.portfolio-card {
-  border-radius: 26px;
-  overflow: hidden;
-  background: var(--surface-strong);
-  border: 1px solid var(--line);
-  box-shadow: var(--shadow-sm);
-  display: flex;
-  flex-direction: column;
-  transition: transform 0.24s ease, box-shadow 0.24s ease, border-color 0.24s ease;
-}
-
-.portfolio-card:hover {
-  transform: translateY(-4px);
-  box-shadow: var(--shadow-md);
-  border-color: var(--line-strong);
-}
-
-.portfolio-card.current {
-  border-color: var(--accent);
-  box-shadow: var(--shadow-md);
-}
-
-.portfolio-banner {
+#studio-portfolio {
   position: relative;
-  aspect-ratio: 16 / 9;
-  overflow: hidden;
-  background: #1C1511;
+  z-index: 1;
+  scroll-margin-top: 84px;
+  overflow-x: clip;
 }
 
-.portfolio-banner img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform 0.45s ease;
-}
-
-.portfolio-card:hover .portfolio-banner img {
-  transform: scale(1.04);
-}
-
-.portfolio-current-pill {
-  position: absolute;
-  top: 12px;
-  left: 12px;
-  padding: 5px 11px;
-  border-radius: var(--radius-pill);
-  background: var(--accent);
-  color: #FFFDF8;
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 0.04em;
-  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.28);
-}
-
-.portfolio-body {
-  padding: 18px 20px 20px;
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  flex: 1;
-}
-
-.portfolio-head {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-
-.portfolio-icon {
-  width: 50px;
-  height: 50px;
-  border-radius: 13px;
-  flex-shrink: 0;
-  border: 1px solid var(--line);
-  box-shadow: var(--shadow-sm);
-}
-
-.portfolio-head-text {
-  min-width: 0;
-}
-
-.portfolio-cat {
-  display: block;
-  font-size: 11px;
-  font-weight: 700;
-  color: var(--accent);
-  letter-spacing: 0.03em;
-}
-
-.portfolio-head h3 {
-  margin: 2px 0 0;
+#studio-portfolio .sp-title {
   font-family: var(--font-display);
-  font-size: 19px;
-  line-height: 1.22;
 }
 
-.portfolio-desc {
-  margin: 0;
-  font-size: 14px;
-  line-height: 1.62;
-  color: var(--ink-soft);
-  flex: 1;
-}
-
-.portfolio-actions {
-  margin-top: 6px;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-
-.portfolio-btn-primary,
-.portfolio-btn-secondary {
-  min-height: 42px;
-  padding: 0 14px;
-  border-radius: 13px;
-  font-size: 13px;
-  font-weight: 750;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 6px;
-  flex: 1 1 120px;
-  transition: transform 0.16s ease, background-color 0.18s ease, border-color 0.18s ease;
-}
-
-.portfolio-btn-primary {
-  background: var(--cta-primary-bg);
-  color: var(--cta-primary-ink);
-  border: 1px solid transparent;
-}
-
-.portfolio-btn-primary:hover {
-  transform: translateY(-1px);
-  opacity: 0.94;
-}
-
-.portfolio-btn-secondary {
-  background: var(--surface-tint);
-  color: var(--ink);
-  border: 1px solid var(--line);
-}
-
-.portfolio-btn-secondary:hover {
-  border-color: var(--accent);
-  background: var(--accent-soft);
-  color: var(--accent);
-}
-
-.portfolio-btn-primary svg,
-.portfolio-btn-secondary svg {
-  width: 14px;
-  height: 14px;
-  flex-shrink: 0;
+html[data-mood="dusk"] #studio-portfolio .sp-root[data-theme="circadian"] {
+  --sp-card: #322121;
+  --sp-card-alt: #3D2828;
+  --sp-border: rgba(255, 221, 190, 0.16);
+  --sp-border-strong: rgba(255, 120, 59, 0.45);
+  --sp-ink: #FDF2E6;
+  --sp-muted: #D7C1B2;
+  --sp-accent: #FF783B;
+  --sp-cta-bg: #FF783B;
+  --sp-cta-ink: #1B110E;
+  --sp-ghost-bg: rgba(255, 242, 230, 0.08);
+  --sp-ghost-ink: #FDF2E6;
+  --sp-planned-bg: rgba(220, 206, 196, 0.08);
+  --sp-planned-ink: #B7A59A;
+  --sp-shadow: 0 18px 40px rgba(0, 0, 0, 0.36);
+  --sp-pop-bg: #160E0E;
+  --sp-pop-ink: #FDF2E6;
 }
 
 /* ==========================================================================
@@ -3163,7 +3031,6 @@ html[data-mood="midnight"] .iphone-bezel {
   .preview-grid,
   .atelier-grid,
   .platforms-grid,
-  .portfolio-grid,
   .referral-callout,
   .fact-grid,
   .press-pitch-grid,
