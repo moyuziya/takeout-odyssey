@@ -275,11 +275,13 @@ window.TAKEOUT_I18N = (function () {
       // Verified Social Hub
       socialTitle: "墨羽工作室 · 官方频道",
       socialYoutube: "YouTube · @YuMoAILab",
-      socialBilibili: "B站 · 墨羽AI实验室",
+      socialBilibili: "B站 · 墨羽AI工作室",
       socialTiktok: "TikTok · @yumo_ai_lab",
       socialGithub: "GitHub · @moyuziya",
       socialDouyinLabel: "抖音号 990588775",
       socialDouyinCopied: "已复制抖音号 990588775 ✓",
+      socialXhsLabel: "小红书 · 495286617",
+      socialXhsCopied: "已复制小红书号 495286617（墨羽AI工作室）✓",
       socialEmail: "moyuziya@163.com",
       // Support Community Card
       supCommunityEyebrow: "官方频道与创作者动态",
@@ -609,11 +611,13 @@ window.TAKEOUT_I18N = (function () {
       // Verified Social Hub
       socialTitle: "YU MO AI LAB · Official Channels",
       socialYoutube: "YouTube · @YuMoAILab",
-      socialBilibili: "Bilibili · 墨羽AI实验室",
+      socialBilibili: "Bilibili · 墨羽AI工作室",
       socialTiktok: "TikTok · @yumo_ai_lab",
       socialGithub: "GitHub · @moyuziya",
       socialDouyinLabel: "Douyin ID: 990588775",
       socialDouyinCopied: "Copied Douyin ID 990588775 ✓",
+      socialXhsLabel: "RedNote: 495286617",
+      socialXhsCopied: "Copied RedNote ID 495286617 ✓",
       socialEmail: "moyuziya@163.com",
       // Support Community Card
       supCommunityEyebrow: "OFFICIAL CHANNELS",
@@ -943,11 +947,13 @@ window.TAKEOUT_I18N = (function () {
       // Verified Social Hub
       socialTitle: "YU MO AI LAB · 공식 채널",
       socialYoutube: "YouTube · @YuMoAILab",
-      socialBilibili: "Bilibili · 墨羽AI实验室",
+      socialBilibili: "Bilibili · 墨羽AI工作室",
       socialTiktok: "TikTok · @yumo_ai_lab",
       socialGithub: "GitHub · @moyuziya",
       socialDouyinLabel: "더우인 ID: 990588775",
       socialDouyinCopied: "더우인 ID 990588775 복사 완료 ✓",
+      socialXhsLabel: "샤오홍슈: 495286617",
+      socialXhsCopied: "샤오홍슈 ID 495286617 복사 완료 ✓",
       socialEmail: "moyuziya@163.com",
       // Support Community Card
       supCommunityEyebrow: "공식 채널 & 개발 소식",
@@ -1277,11 +1283,13 @@ window.TAKEOUT_I18N = (function () {
       // Verified Social Hub
       socialTitle: "YU MO AI LAB · 公式チャンネル",
       socialYoutube: "YouTube · @YuMoAILab",
-      socialBilibili: "Bilibili · 墨羽AI实验室",
+      socialBilibili: "Bilibili · 墨羽AI工作室",
       socialTiktok: "TikTok · @yumo_ai_lab",
       socialGithub: "GitHub · @moyuziya",
       socialDouyinLabel: "Douyin ID: 990588775",
       socialDouyinCopied: "Douyin ID 990588775 をコピーしました ✓",
+      socialXhsLabel: "RED: 495286617",
+      socialXhsCopied: "RED ID 495286617 をコピーしました ✓",
       socialEmail: "moyuziya@163.com",
       // Support Community Card
       supCommunityEyebrow: "公式チャンネル",
@@ -1611,11 +1619,13 @@ window.TAKEOUT_I18N = (function () {
       // Verified Social Hub
       socialTitle: "墨羽工作室 · 官方頻道",
       socialYoutube: "YouTube · @YuMoAILab",
-      socialBilibili: "B站 · 墨羽AI实验室",
+      socialBilibili: "B站 · 墨羽AI工作室",
       socialTiktok: "TikTok · @yumo_ai_lab",
       socialGithub: "GitHub · @moyuziya",
       socialDouyinLabel: "抖音號 990588775",
       socialDouyinCopied: "已複製抖音號 990588775 ✓",
+      socialXhsLabel: "小紅書 · 495286617",
+      socialXhsCopied: "已複製小紅書號 495286617（墨羽AI工作室）✓",
       socialEmail: "moyuziya@163.com",
       // Support Community Card
       supCommunityEyebrow: "官方頻道與開發動態",

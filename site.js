@@ -1151,12 +1151,21 @@
       previewVideo.addEventListener("volumechange", pauseRadioForVideo);
     }
 
-    // Verified Social Hub Douyin ID 1-click copy chips
+    // Verified Social Hub Douyin & Xiaohongshu ID 1-click copy chips
     document.querySelectorAll("[data-copy-douyin]").forEach(function (btn) {
       btn.addEventListener("click", function () {
         const label = btn.querySelector("[data-copy-label]") || btn;
         copyTextWithFeedback(DOUYIN_ID, btn, label, t().socialDouyinCopied, function () {
           return t().socialDouyinLabel;
+        });
+      });
+    });
+
+    document.querySelectorAll("[data-copy-xhs]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        const label = btn.querySelector("[data-copy-label]") || btn;
+        copyTextWithFeedback("495286617", btn, label, t().socialXhsCopied, function () {
+          return t().socialXhsLabel;
         });
       });
     });
