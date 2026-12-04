@@ -662,8 +662,8 @@
     const base = assetBase();
     const video = document.getElementById("preview-video");
     if (video) {
-      const isZh = currentLang === "zh-Hans" || currentLang === "zh-Hant";
-      const targetVariant = isZh ? "zh" : "en";
+      const supported = { "zh-Hans": "zh-Hans", en: "en", ko: "ko", ja: "ja", "zh-Hant": "zh-Hant" };
+      const targetVariant = supported[currentLang] || "en";
       const nextPoster = base + "assets/video/preview-" + targetVariant + "-poster.webp";
       const nextSrc = base + "assets/video/preview-" + targetVariant + ".mp4";
       if (video.getAttribute("data-video-lang") !== targetVariant) {
